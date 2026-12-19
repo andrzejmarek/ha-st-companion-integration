@@ -18,8 +18,8 @@ LABELS={"volume":"Głośność","mute":"Wyciszenie","source":"Źródło","illumi
 
 LABELS.update(last_command="Wynik ostatniego polecenia",budget="Dzienny limit wywołań dodatku",progress="Postęp według urządzenia",remaining="Szacowany czas do końca",program="Wybrany program",
     brightness="Jasność względna",microwave="Ustawiona moc mikrofal",watts="Pobór mocy",
-    channel="Kanał",water_temp="Ustawienie temperatury wody",rpm="Ustawienie wirowania",rinses="Ustawiona liczba płukań",
-    dry_level="Ustawiony poziom suszenia",humidity="Wilgotność względna")
+    channel="Kanał",water_temp="Temperatura wody",rpm="Prędkość wirowania",rinses="Liczba płukań",
+    dry_level="Poziom suszenia",humidity="Wilgotność względna")
 MEASUREMENTS={
     "temperature":("temperature","°C"),"target":("temperature","°C"),
     "illuminance":("illuminance","lx"),"remaining":("duration","min"),
@@ -147,6 +147,10 @@ class Reading(CoordinatorEntity,SensorEntity):
     def extra_state_attributes(self):
         if self.device=="bridge" and self.key=="last_command":
             return self.coordinator.data.get("last_command",{})
+        if self.key in {"program", "phase", "mode", "dry_level", "water_temp", "rpm", "playback"}:
+            raw = self.native_value
+            if raw is not None:
+                return {"raw_value": raw}
         return None
 
 class Attribute(CoordinatorEntity,SensorEntity):

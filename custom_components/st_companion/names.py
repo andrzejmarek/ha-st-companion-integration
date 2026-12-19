@@ -30,6 +30,8 @@ def reading_key(profile, part, key):
     """Choose wording by profile, independently of the registry's unique ID."""
     if part == "cavity-01":
         return "second_" + key
+    if profile in ("washer", "dryer") and key in ("program", "phase"):
+        return f"{profile}_{key}"
     if (profile, key) in {("light", "mode"), ("audio", "mode"), ("audio", "power")}:
         return f"{profile}_{key}"
     return key

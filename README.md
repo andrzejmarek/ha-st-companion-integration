@@ -30,7 +30,7 @@ If the app is signed out or waiting for Samsung sign-in, device entities become 
 
 ## Troubleshooting
 
-If setup fails, verify that the app is running and both pairing keys match. Version 0.7.0 uses protocol 1 and rejects stale or unsigned snapshots. Check **Diagnostics** in the app for authorization and rate limits. Keep backups private. Do not include keys, sign-in URLs, snapshots or device IDs in public issues.
+If setup fails, verify that the app is running and both pairing keys match. The integration uses protocol 1 and rejects stale or unsigned snapshots. Check **Diagnostics** in the app for authorization and rate limits. Keep backups private. Do not include keys, sign-in URLs, snapshots or device IDs in public issues.
 
 Install `cryptography` in your test environment. Run offline tests with `python3 -m unittest discover -s tests`. The app and integration have their own releases. Update both if the protocol changes.
 

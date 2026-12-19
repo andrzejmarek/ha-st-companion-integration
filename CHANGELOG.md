@@ -1,3 +1,8 @@
+## 0.7.1
+
+- Translate laundry cycles, settings, appliance phases, oven choices and playback states in English and Polish. Preserve entity IDs and state values for automations.
+- Keep unknown program codes visible when no matching device table exists.
+
 ## 0.7.0
 
 - Install the app from its custom repository through Supervisor after confirmation. Discover and reuse existing apps, including stopped instances.
