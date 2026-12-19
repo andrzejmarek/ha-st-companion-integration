@@ -7,24 +7,87 @@
     },
     "step": {
       "user": {
-        "title": "ST Companion",
-        "description": "W aplikacji ST Companion wybierz „Wygeneruj kod” w kroku 4 kreatora lub w Ustawieniach w sekcji „Parowanie z Home Assistant”. Wklej kod tutaj w ciągu 5 minut.",
+        "title": "Połącz z dodatkiem",
+        "description": "Home Assistant użyje zainstalowanego dodatku lub zainstaluje go z [repozytorium ST Companion]({repository}). Po połączeniu otwórz dodatek, aby zalogować się do Samsunga.",
+        "menu_options": {
+          "automatic": "Połącz automatycznie",
+          "manual": "Użyj kodu"
+        }
+      },
+      "reconfigure": {
+        "title": "Połącz z dodatkiem",
+        "description": "Połącz ponownie bez usuwania encji. Jeśli brakuje dodatku, Home Assistant zainstaluje go z [repozytorium ST Companion]({repository}).",
+        "menu_options": {
+          "automatic": "Połącz automatycznie",
+          "manual": "Użyj kodu"
+        }
+      },
+      "store": {
+        "title": "Nie połączono",
+        "description": "Sprawdź [repozytorium]({repository}) w sklepie i dziennik Supervisora. Jeśli trwa instalacja, poczekaj na jej zakończenie.",
+        "menu_options": {
+          "automatic": "Spróbuj ponownie",
+          "manual": "Użyj kodu"
+        }
+      },
+      "conflict": {
+        "title": "Nie połączono",
+        "description": "Wykryto inną instalację lub kilka kopii. Użyj kodu z właściwego dodatku.",
+        "menu_options": {
+          "automatic": "Spróbuj ponownie",
+          "manual": "Użyj kodu"
+        }
+      },
+      "unavailable": {
+        "title": "Nie połączono",
+        "description": "Nie udało się potwierdzić połączenia. Sprawdź, czy dodatek działa.",
+        "menu_options": {
+          "automatic": "Spróbuj ponownie",
+          "manual": "Użyj kodu"
+        }
+      },
+      "legacy": {
+        "title": "Nie połączono",
+        "description": "Zaktualizuj dodatek do wersji 0.7.0 lub nowszej albo użyj kodu.",
+        "menu_options": {
+          "automatic": "Spróbuj ponownie",
+          "manual": "Użyj kodu"
+        }
+      },
+      "unsupported": {
+        "title": "Nie połączono",
+        "description": "Instalacja automatyczna wymaga Supervisora. Jeśli masz już działający dodatek, użyj kodu.",
+        "menu_options": {
+          "automatic": "Spróbuj ponownie",
+          "manual": "Użyj kodu"
+        }
+      },
+      "save_error": {
+        "title": "Nie połączono",
+        "description": "Sprawdź uprawnienia do zapisu w katalogu .storage.",
+        "menu_options": {
+          "automatic": "Spróbuj ponownie",
+          "manual": "Użyj kodu"
+        }
+      },
+      "manual": {
+        "title": "Parowanie kodem",
+        "description": "W dodatku otwórz Ustawienia → Home Assistant lub krok 4 kreatora. Wygeneruj kod i wklej go w ciągu 5 minut.",
         "data": {
           "code": "Jednorazowy kod parowania"
         }
       },
-      "reconfigure": {
-        "title": "ST Companion",
-        "description": "W aplikacji ST Companion wybierz „Wygeneruj kod” w kroku 4 kreatora lub w Ustawieniach w sekcji „Parowanie z Home Assistant”. Wklej kod tutaj w ciągu 5 minut.",
-        "data": {
-          "code": "Jednorazowy kod parowania"
-        }
+      "automatic": {
+        "title": "Łączenie z dodatkiem"
       }
     },
     "error": {
       "app_offline": "Sprawdź, czy dodatek działa, i wygeneruj nowy kod.",
       "invalid_code": "Kod jest nieprawidłowy, wykorzystany lub wygasł. Wygeneruj nowy.",
       "save_failed": "Nie udało się zapisać powiązania."
+    },
+    "progress": {
+      "automatic": "Sprawdzam dodatek i połączenie. Pierwsza instalacja może potrwać kilka minut."
     }
   },
   "entity": {
@@ -130,16 +193,16 @@
         "name": "Druga komora – Źródło"
       },
       "illuminance": {
-        "name": "Natężenie światła"
+        "name": "Natężenie oświetlenia"
       },
       "second_illuminance": {
-        "name": "Druga komora – Natężenie światła"
+        "name": "Druga komora – Natężenie oświetlenia"
       },
       "sound": {
-        "name": "Dźwięk"
+        "name": "Poziom ciśnienia akustycznego"
       },
       "second_sound": {
-        "name": "Druga komora – Dźwięk"
+        "name": "Druga komora – Poziom ciśnienia akustycznego"
       },
       "playback": {
         "name": "Odtwarzanie",
@@ -235,7 +298,7 @@
           "429": "Przerwa po limicie",
           "on": "Włączone",
           "off": "Wyłączone",
-          "ready": "Oczekiwanie na odczyt",
+          "ready": "Gotowy",
           "stop": "Zatrzymano",
           "run": "W trakcie",
           "running": "W trakcie",
@@ -270,7 +333,8 @@
           "login": "Logowanie",
           "budget": "Limit dzienny",
           "queued": "W kolejce",
-          "sending": "Wysyłanie"
+          "sending": "Wysyłanie",
+          "noSound": "Nie wykryto dźwięku"
         }
       },
       "second_mode": {
@@ -279,7 +343,7 @@
           "429": "Przerwa po limicie",
           "on": "Włączone",
           "off": "Wyłączone",
-          "ready": "Oczekiwanie na odczyt",
+          "ready": "Gotowy",
           "stop": "Zatrzymano",
           "run": "W trakcie",
           "running": "W trakcie",
@@ -314,7 +378,8 @@
           "login": "Logowanie",
           "budget": "Limit dzienny",
           "queued": "W kolejce",
-          "sending": "Wysyłanie"
+          "sending": "Wysyłanie",
+          "noSound": "Nie wykryto dźwięku"
         }
       },
       "phase": {
@@ -323,12 +388,12 @@
           "429": "Przerwa po limicie",
           "on": "Włączone",
           "off": "Wyłączone",
-          "ready": "Oczekiwanie na odczyt",
+          "ready": "Gotowy",
           "stop": "Zatrzymano",
           "run": "W trakcie",
           "running": "W trakcie",
           "active": "Aktywny",
-          "idle": "Bezczynny",
+          "idle": "Brak aktywnego etapu",
           "paused": "Wstrzymano",
           "pause": "Wstrzymano",
           "detected": "Wykryto dźwięk",
@@ -358,7 +423,13 @@
           "login": "Logowanie",
           "budget": "Limit dzienny",
           "queued": "W kolejce",
-          "sending": "Wysyłanie"
+          "sending": "Wysyłanie",
+          "noSound": "Nie wykryto dźwięku",
+          "prewash": "Mycie wstępne",
+          "heat": "Nagrzewanie",
+          "preheat": "Nagrzewanie wstępne",
+          "cooking": "Pieczenie",
+          "cooling": "Chłodzenie"
         }
       },
       "second_phase": {
@@ -367,12 +438,12 @@
           "429": "Przerwa po limicie",
           "on": "Włączone",
           "off": "Wyłączone",
-          "ready": "Oczekiwanie na odczyt",
+          "ready": "Gotowy",
           "stop": "Zatrzymano",
           "run": "W trakcie",
           "running": "W trakcie",
           "active": "Aktywny",
-          "idle": "Bezczynny",
+          "idle": "Brak aktywnego etapu",
           "paused": "Wstrzymano",
           "pause": "Wstrzymano",
           "detected": "Wykryto dźwięk",
@@ -402,14 +473,20 @@
           "login": "Logowanie",
           "budget": "Limit dzienny",
           "queued": "W kolejce",
-          "sending": "Wysyłanie"
+          "sending": "Wysyłanie",
+          "noSound": "Nie wykryto dźwięku",
+          "prewash": "Mycie wstępne",
+          "heat": "Nagrzewanie",
+          "preheat": "Nagrzewanie wstępne",
+          "cooking": "Pieczenie",
+          "cooling": "Chłodzenie"
         }
       },
       "end": {
-        "name": "Planowane zakończenie"
+        "name": "Przewidywane zakończenie"
       },
       "second_end": {
-        "name": "Druga komora – Planowane zakończenie"
+        "name": "Druga komora – Przewidywane zakończenie"
       },
       "target": {
         "name": "Temperatura zadana"
@@ -418,10 +495,10 @@
         "name": "Druga komora – Temperatura zadana"
       },
       "temperature": {
-        "name": "Temperatura"
+        "name": "Temperatura w komorze"
       },
       "second_temperature": {
-        "name": "Druga komora – Temperatura"
+        "name": "Druga komora – Temperatura w komorze"
       },
       "power": {
         "name": "Zasilanie",
@@ -512,19 +589,27 @@
         }
       },
       "remote": {
-        "name": "Smart Control"
+        "name": "Zezwolenie na zdalne sterowanie",
+        "state": {
+          "off": "Niedozwolone",
+          "on": "Dozwolone"
+        }
       },
       "second_remote": {
-        "name": "Druga komora – Smart Control"
+        "name": "Druga komora – Zezwolenie na zdalne sterowanie",
+        "state": {
+          "off": "Niedozwolone",
+          "on": "Dozwolone"
+        }
       },
       "calls": {
-        "name": "Dzisiejsze wywołania (UTC)"
+        "name": "Wywołania dodatku dzisiaj (UTC)"
       },
       "quota": {
-        "name": "Przekroczenia limitu"
+        "name": "Błędy limitu SmartThings (łącznie)"
       },
       "status": {
-        "name": "Stan połączenia",
+        "name": "Stan dodatku",
         "state": {
           "429": "Przerwa po limicie",
           "on": "Włączone",
@@ -564,14 +649,16 @@
           "login": "Logowanie",
           "budget": "Limit dzienny",
           "queued": "W kolejce",
-          "sending": "Wysyłanie"
+          "sending": "Wysyłanie",
+          "signed_out": "Wylogowano",
+          "start": "Uruchamianie"
         }
       },
       "last_ok": {
-        "name": "Ostatni udany odczyt"
+        "name": "Ostatnia udana operacja"
       },
       "last_command": {
-        "name": "Ostatnie polecenie",
+        "name": "Wynik ostatniego polecenia",
         "state": {
           "429": "Przerwa po limicie",
           "on": "Włączone",
@@ -581,7 +668,7 @@
           "run": "W trakcie",
           "running": "W trakcie",
           "active": "Aktywny",
-          "idle": "Bezczynny",
+          "idle": "Brak poleceń",
           "paused": "Wstrzymano",
           "pause": "Wstrzymano",
           "detected": "Wykryto dźwięk",
@@ -615,37 +702,93 @@
         }
       },
       "budget": {
-        "name": "Dzienny limit wywołań"
+        "name": "Dzienny limit wywołań dodatku"
       },
       "progress": {
-        "name": "Postęp"
+        "name": "Postęp według urządzenia"
       },
       "second_progress": {
-        "name": "Druga komora – Postęp"
+        "name": "Druga komora – Postęp według urządzenia"
       },
       "remaining": {
-        "name": "Pozostały czas"
+        "name": "Szacowany czas do końca"
       },
       "second_remaining": {
-        "name": "Druga komora – Pozostały czas"
+        "name": "Druga komora – Szacowany czas do końca"
       },
       "program": {
-        "name": "Program"
+        "name": "Wybrany program",
+        "state": {
+          "Convection": "Termoobieg",
+          "Conventional": "Góra i dół",
+          "LargeGrill": "Duży grill",
+          "SmallGrill": "Mały grill",
+          "KeepWarm": "Podtrzymywanie ciepła",
+          "Bottom": "Grzanie dolne",
+          "EcoConvection": "Termoobieg Eco",
+          "SteamCook": "Gotowanie na parze",
+          "Defrost": "Rozmrażanie",
+          "SteamConvection": "Termoobieg z parą",
+          "FanGrill": "Grill z wentylatorem",
+          "TopHeatPluseConvection": "Góra i termoobieg",
+          "BottomHeatPluseConvection": "Dół i termoobieg",
+          "BottomConvection": "Dół i termoobieg",
+          "ProveDough": "Wyrastanie ciasta",
+          "PizzaCook": "Pizza",
+          "Drying": "Suszenie",
+          "AirFryer": "Frytkownica powietrzna",
+          "auto": "Automatyczny",
+          "eco": "Eco",
+          "intensive": "Intensywny",
+          "delicate": "Delikatny",
+          "express": "Ekspresowy",
+          "preWash": "Płukanie wstępne",
+          "selfClean": "Samoczyszczenie",
+          "extraSilence": "Cichy"
+        }
       },
       "second_program": {
-        "name": "Druga komora – Program"
+        "name": "Druga komora – Wybrany program",
+        "state": {
+          "Convection": "Termoobieg",
+          "Conventional": "Góra i dół",
+          "LargeGrill": "Duży grill",
+          "SmallGrill": "Mały grill",
+          "KeepWarm": "Podtrzymywanie ciepła",
+          "Bottom": "Grzanie dolne",
+          "EcoConvection": "Termoobieg Eco",
+          "SteamCook": "Gotowanie na parze",
+          "Defrost": "Rozmrażanie",
+          "SteamConvection": "Termoobieg z parą",
+          "FanGrill": "Grill z wentylatorem",
+          "TopHeatPluseConvection": "Góra i termoobieg",
+          "BottomHeatPluseConvection": "Dół i termoobieg",
+          "BottomConvection": "Dół i termoobieg",
+          "ProveDough": "Wyrastanie ciasta",
+          "PizzaCook": "Pizza",
+          "Drying": "Suszenie",
+          "AirFryer": "Frytkownica powietrzna",
+          "auto": "Automatyczny",
+          "eco": "Eco",
+          "intensive": "Intensywny",
+          "delicate": "Delikatny",
+          "express": "Ekspresowy",
+          "preWash": "Płukanie wstępne",
+          "selfClean": "Samoczyszczenie",
+          "extraSilence": "Cichy"
+        }
       },
       "brightness": {
-        "name": "Poziom jasności"
+        "name": "Jasność względna"
       },
       "second_brightness": {
-        "name": "Druga komora – Poziom jasności"
+        "name": "Druga komora – Jasność względna"
       },
       "microwave": {
-        "name": "Moc mikrofal"
+        "name": "Ustawiona moc mikrofal"
       },
       "second_microwave": {
-        "name": "Druga komora – Moc mikrofal"
+        "name": "Druga komora – Ustawiona moc mikrofal"
       },
       "watts": {
         "name": "Pobór mocy"
@@ -660,34 +803,55 @@
         "name": "Druga komora – Kanał"
       },
       "water_temp": {
-        "name": "Temperatura wody"
+        "name": "Ustawienie temperatury wody"
       },
       "second_water_temp": {
-        "name": "Druga komora – Temperatura wody"
+        "name": "Druga komora – Ustawienie temperatury wody"
       },
       "rpm": {
-        "name": "Wirowanie"
+        "name": "Ustawienie wirowania"
       },
       "second_rpm": {
-        "name": "Druga komora – Wirowanie"
+        "name": "Druga komora – Ustawienie wirowania"
       },
       "rinses": {
-        "name": "Płukania"
+        "name": "Ustawiona liczba płukań"
       },
       "second_rinses": {
-        "name": "Druga komora – Płukania"
+        "name": "Druga komora – Ustawiona liczba płukań"
       },
       "dry_level": {
-        "name": "Poziom suszenia"
+        "name": "Ustawiony poziom suszenia"
       },
       "second_dry_level": {
-        "name": "Druga komora – Poziom suszenia"
+        "name": "Druga komora – Ustawiony poziom suszenia"
       },
       "humidity": {
-        "name": "Wilgotność"
+        "name": "Wilgotność względna"
       },
       "second_humidity": {
-        "name": "Druga komora – Wilgotność"
+        "name": "Druga komora – Wilgotność względna"
+      },
+      "audio_mode": {
+        "name": "Stan detekcji dźwięku",
+        "state": {
+          "detected": "Wykryto dźwięk",
+          "noSound": "Nie wykryto dźwięku",
+          "disabled": "Detekcja wyłączona"
+        }
+      },
+      "light_mode": {
+        "name": "Dostępność pomiaru",
+        "state": {
+          "online": "Dostępny"
+        }
+      },
+      "audio_power": {
+        "name": "Zasilanie czujnika",
+        "state": {
+          "on": "Włączone",
+          "off": "Wyłączone"
+        }
       }
     },
     "binary_sensor": {
@@ -698,16 +862,16 @@
         "name": "Druga komora – Drzwi"
       },
       "detected": {
-        "name": "Wykrycie dźwięku"
+        "name": "Wykryto dźwięk"
       },
       "second_detected": {
-        "name": "Druga komora – Wykrycie dźwięku"
+        "name": "Druga komora – Wykryto dźwięk"
       },
       "listening": {
-        "name": "Detekcja dźwięku"
+        "name": "Funkcja wykrywania dźwięku"
       },
       "second_listening": {
-        "name": "Druga komora – Detekcja dźwięku"
+        "name": "Druga komora – Funkcja wykrywania dźwięku"
       },
       "child_lock": {
         "name": "Blokada rodzicielska"
@@ -716,16 +880,16 @@
         "name": "Druga komora – Blokada rodzicielska"
       },
       "auto_open": {
-        "name": "Automatyczne otwieranie"
+        "name": "Automatyczne otwieranie po cyklu"
       },
       "second_auto_open": {
-        "name": "Druga komora – Automatyczne otwieranie"
+        "name": "Druga komora – Automatyczne otwieranie po cyklu"
       },
       "lamp": {
-        "name": "Oświetlenie"
+        "name": "Stan oświetlenia"
       },
       "second_lamp": {
-        "name": "Druga komora – Oświetlenie"
+        "name": "Druga komora – Stan oświetlenia"
       }
     },
     "select": {

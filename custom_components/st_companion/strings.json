@@ -7,24 +7,87 @@
     },
     "step": {
       "user": {
-        "title": "ST Companion",
-        "description": "In the ST Companion app, choose Generate code in step 4 of the setup wizard or under Settings → Pair with Home Assistant. Paste the code here within 5 minutes.",
+        "title": "Connect to the app",
+        "description": "Home Assistant will use the installed app or install it from the [ST Companion repository]({repository}). Once connected, open the app to sign in to Samsung.",
+        "menu_options": {
+          "automatic": "Connect automatically",
+          "manual": "Use a code"
+        }
+      },
+      "reconfigure": {
+        "title": "Connect to the app",
+        "description": "Reconnect without removing entities. If the app is missing, Home Assistant will install it from the [ST Companion repository]({repository}).",
+        "menu_options": {
+          "automatic": "Connect automatically",
+          "manual": "Use a code"
+        }
+      },
+      "store": {
+        "title": "Connection failed",
+        "description": "Check the [repository]({repository}) in the app store and the Supervisor log. If installation is in progress, wait for it to finish.",
+        "menu_options": {
+          "automatic": "Retry",
+          "manual": "Use a code"
+        }
+      },
+      "conflict": {
+        "title": "Connection failed",
+        "description": "A different installation or multiple copies were found. Use a code from the intended app.",
+        "menu_options": {
+          "automatic": "Retry",
+          "manual": "Use a code"
+        }
+      },
+      "unavailable": {
+        "title": "Connection failed",
+        "description": "Could not verify the connection. Check that the app is running.",
+        "menu_options": {
+          "automatic": "Retry",
+          "manual": "Use a code"
+        }
+      },
+      "legacy": {
+        "title": "Connection failed",
+        "description": "Update the app to 0.7.0 or later, or use a code.",
+        "menu_options": {
+          "automatic": "Retry",
+          "manual": "Use a code"
+        }
+      },
+      "unsupported": {
+        "title": "Connection failed",
+        "description": "Automatic installation requires Supervisor. If the app is already running, use a code.",
+        "menu_options": {
+          "automatic": "Retry",
+          "manual": "Use a code"
+        }
+      },
+      "save_error": {
+        "title": "Connection failed",
+        "description": "Check write access to the .storage directory.",
+        "menu_options": {
+          "automatic": "Retry",
+          "manual": "Use a code"
+        }
+      },
+      "manual": {
+        "title": "Pair with a code",
+        "description": "In the app, open Settings → Home Assistant or step 4 of the wizard. Generate a code and paste it here within five minutes.",
         "data": {
           "code": "One-time pairing code"
         }
       },
-      "reconfigure": {
-        "title": "ST Companion",
-        "description": "In the ST Companion app, choose Generate code in step 4 of the setup wizard or under Settings → Pair with Home Assistant. Paste the code here within 5 minutes.",
-        "data": {
-          "code": "One-time pairing code"
-        }
+      "automatic": {
+        "title": "Connecting to the app"
       }
     },
     "error": {
       "app_offline": "Check that the app is running and generate a new code.",
       "invalid_code": "Invalid, used or expired code. Generate a new one.",
       "save_failed": "Unable to save pairing."
+    },
+    "progress": {
+      "automatic": "Checking the app and connection. First installation can take several minutes."
     }
   },
   "entity": {
@@ -136,10 +199,10 @@
         "name": "Second cavity – Illuminance"
       },
       "sound": {
-        "name": "Sound"
+        "name": "Sound pressure level"
       },
       "second_sound": {
-        "name": "Second cavity – Sound"
+        "name": "Second cavity – Sound pressure level"
       },
       "playback": {
         "name": "Playback",
@@ -235,7 +298,7 @@
           "429": "Rate limit cooldown",
           "on": "On",
           "off": "Off",
-          "ready": "Waiting for a reading",
+          "ready": "Ready",
           "stop": "Stopped",
           "run": "Running",
           "running": "Running",
@@ -270,7 +333,8 @@
           "login": "Signing in",
           "budget": "Daily limit",
           "queued": "Queued",
-          "sending": "Sending"
+          "sending": "Sending",
+          "noSound": "No sound detected"
         }
       },
       "second_mode": {
@@ -279,7 +343,7 @@
           "429": "Rate limit cooldown",
           "on": "On",
           "off": "Off",
-          "ready": "Waiting for a reading",
+          "ready": "Ready",
           "stop": "Stopped",
           "run": "Running",
           "running": "Running",
@@ -314,21 +378,22 @@
           "login": "Signing in",
           "budget": "Daily limit",
           "queued": "Queued",
-          "sending": "Sending"
+          "sending": "Sending",
+          "noSound": "No sound detected"
         }
       },
       "phase": {
-        "name": "Program phase",
+        "name": "Cycle phase",
         "state": {
           "429": "Rate limit cooldown",
           "on": "On",
           "off": "Off",
-          "ready": "Waiting for a reading",
+          "ready": "Ready",
           "stop": "Stopped",
           "run": "Running",
           "running": "Running",
           "active": "Active",
-          "idle": "Idle",
+          "idle": "No active phase",
           "paused": "Paused",
           "pause": "Paused",
           "detected": "Sound detected",
@@ -358,21 +423,27 @@
           "login": "Signing in",
           "budget": "Daily limit",
           "queued": "Queued",
-          "sending": "Sending"
+          "sending": "Sending",
+          "noSound": "No sound detected",
+          "prewash": "Prewash",
+          "heat": "Heating",
+          "preheat": "Preheating",
+          "cooking": "Cooking",
+          "cooling": "Cooling"
         }
       },
       "second_phase": {
-        "name": "Second cavity – Program phase",
+        "name": "Second cavity – Cycle phase",
         "state": {
           "429": "Rate limit cooldown",
           "on": "On",
           "off": "Off",
-          "ready": "Waiting for a reading",
+          "ready": "Ready",
           "stop": "Stopped",
           "run": "Running",
           "running": "Running",
           "active": "Active",
-          "idle": "Idle",
+          "idle": "No active phase",
           "paused": "Paused",
           "pause": "Paused",
           "detected": "Sound detected",
@@ -402,14 +473,20 @@
           "login": "Signing in",
           "budget": "Daily limit",
           "queued": "Queued",
-          "sending": "Sending"
+          "sending": "Sending",
+          "noSound": "No sound detected",
+          "prewash": "Prewash",
+          "heat": "Heating",
+          "preheat": "Preheating",
+          "cooking": "Cooking",
+          "cooling": "Cooling"
         }
       },
       "end": {
-        "name": "Estimated completion"
+        "name": "Estimated finish time"
       },
       "second_end": {
-        "name": "Second cavity – Estimated completion"
+        "name": "Second cavity – Estimated finish time"
       },
       "target": {
         "name": "Target temperature"
@@ -418,10 +495,10 @@
         "name": "Second cavity – Target temperature"
       },
       "temperature": {
-        "name": "Temperature"
+        "name": "Cavity temperature"
       },
       "second_temperature": {
-        "name": "Second cavity – Temperature"
+        "name": "Second cavity – Cavity temperature"
       },
       "power": {
         "name": "Power",
@@ -512,19 +589,27 @@
         }
       },
       "remote": {
-        "name": "Smart Control"
+        "name": "Remote control permission",
+        "state": {
+          "off": "Not allowed",
+          "on": "Allowed"
+        }
       },
       "second_remote": {
-        "name": "Second cavity – Smart Control"
+        "name": "Second cavity – Remote control permission",
+        "state": {
+          "off": "Not allowed",
+          "on": "Allowed"
+        }
       },
       "calls": {
-        "name": "Calls today (UTC)"
+        "name": "App calls today (UTC)"
       },
       "quota": {
-        "name": "Rate limit events"
+        "name": "SmartThings rate limit errors (total)"
       },
       "status": {
-        "name": "Connection status",
+        "name": "App status",
         "state": {
           "429": "Rate limit cooldown",
           "on": "On",
@@ -564,14 +649,16 @@
           "login": "Signing in",
           "budget": "Daily limit",
           "queued": "Queued",
-          "sending": "Sending"
+          "sending": "Sending",
+          "signed_out": "Signed out",
+          "start": "Starting"
         }
       },
       "last_ok": {
-        "name": "Last successful read"
+        "name": "Last successful operation"
       },
       "last_command": {
-        "name": "Last command",
+        "name": "Last command result",
         "state": {
           "429": "Rate limit cooldown",
           "on": "On",
@@ -581,7 +668,7 @@
           "run": "Running",
           "running": "Running",
           "active": "Active",
-          "idle": "Idle",
+          "idle": "No commands",
           "paused": "Paused",
           "pause": "Paused",
           "detected": "Sound detected",
@@ -615,37 +702,93 @@
         }
       },
       "budget": {
-        "name": "Daily call limit"
+        "name": "Daily app call limit"
       },
       "progress": {
-        "name": "Progress"
+        "name": "Device-reported progress"
       },
       "second_progress": {
-        "name": "Second cavity – Progress"
+        "name": "Second cavity – Device-reported progress"
       },
       "remaining": {
-        "name": "Time remaining"
+        "name": "Estimated time remaining"
       },
       "second_remaining": {
-        "name": "Second cavity – Time remaining"
+        "name": "Second cavity – Estimated time remaining"
       },
       "program": {
-        "name": "Program"
+        "name": "Selected program",
+        "state": {
+          "Convection": "Convection",
+          "Conventional": "Conventional",
+          "LargeGrill": "Large grill",
+          "SmallGrill": "Small grill",
+          "KeepWarm": "Keep warm",
+          "Bottom": "Bottom heat",
+          "EcoConvection": "Eco convection",
+          "SteamCook": "Steam cook",
+          "Defrost": "Defrost",
+          "SteamConvection": "Steam convection",
+          "FanGrill": "Fan grill",
+          "TopHeatPluseConvection": "Top heat and convection",
+          "BottomHeatPluseConvection": "Bottom heat and convection",
+          "BottomConvection": "Bottom heat and convection",
+          "ProveDough": "Proof dough",
+          "PizzaCook": "Pizza",
+          "Drying": "Drying",
+          "AirFryer": "Air fry",
+          "auto": "Automatic",
+          "eco": "Eco",
+          "intensive": "Intensive",
+          "delicate": "Delicate",
+          "express": "Express",
+          "preWash": "Prewash",
+          "selfClean": "Self-clean",
+          "extraSilence": "Quiet"
+        }
       },
       "second_program": {
-        "name": "Second cavity – Program"
+        "name": "Second cavity – Selected program",
+        "state": {
+          "Convection": "Convection",
+          "Conventional": "Conventional",
+          "LargeGrill": "Large grill",
+          "SmallGrill": "Small grill",
+          "KeepWarm": "Keep warm",
+          "Bottom": "Bottom heat",
+          "EcoConvection": "Eco convection",
+          "SteamCook": "Steam cook",
+          "Defrost": "Defrost",
+          "SteamConvection": "Steam convection",
+          "FanGrill": "Fan grill",
+          "TopHeatPluseConvection": "Top heat and convection",
+          "BottomHeatPluseConvection": "Bottom heat and convection",
+          "BottomConvection": "Bottom heat and convection",
+          "ProveDough": "Proof dough",
+          "PizzaCook": "Pizza",
+          "Drying": "Drying",
+          "AirFryer": "Air fry",
+          "auto": "Automatic",
+          "eco": "Eco",
+          "intensive": "Intensive",
+          "delicate": "Delicate",
+          "express": "Express",
+          "preWash": "Prewash",
+          "selfClean": "Self-clean",
+          "extraSilence": "Quiet"
+        }
       },
       "brightness": {
-        "name": "Brightness"
+        "name": "Relative brightness level"
       },
       "second_brightness": {
-        "name": "Second cavity – Brightness"
+        "name": "Second cavity – Relative brightness level"
       },
       "microwave": {
-        "name": "Microwave power"
+        "name": "Microwave power setting"
       },
       "second_microwave": {
-        "name": "Second cavity – Microwave power"
+        "name": "Second cavity – Microwave power setting"
       },
       "watts": {
         "name": "Power draw"
@@ -660,34 +803,55 @@
         "name": "Second cavity – Channel"
       },
       "water_temp": {
-        "name": "Water temperature"
+        "name": "Water temperature setting"
       },
       "second_water_temp": {
-        "name": "Second cavity – Water temperature"
+        "name": "Second cavity – Water temperature setting"
       },
       "rpm": {
-        "name": "Spin speed"
+        "name": "Spin setting"
       },
       "second_rpm": {
-        "name": "Second cavity – Spin speed"
+        "name": "Second cavity – Spin setting"
       },
       "rinses": {
-        "name": "Rinses"
+        "name": "Rinse count setting"
       },
       "second_rinses": {
-        "name": "Second cavity – Rinses"
+        "name": "Second cavity – Rinse count setting"
       },
       "dry_level": {
-        "name": "Dryness"
+        "name": "Dryness setting"
       },
       "second_dry_level": {
-        "name": "Second cavity – Dryness"
+        "name": "Second cavity – Dryness setting"
       },
       "humidity": {
-        "name": "Humidity"
+        "name": "Relative humidity"
       },
       "second_humidity": {
-        "name": "Second cavity – Humidity"
+        "name": "Second cavity – Relative humidity"
+      },
+      "audio_mode": {
+        "name": "Sound detection status",
+        "state": {
+          "detected": "Sound detected",
+          "noSound": "No sound detected",
+          "disabled": "Detection disabled"
+        }
+      },
+      "light_mode": {
+        "name": "Measurement availability",
+        "state": {
+          "online": "Available"
+        }
+      },
+      "audio_power": {
+        "name": "Sensor power",
+        "state": {
+          "on": "On",
+          "off": "Off"
+        }
       }
     },
     "binary_sensor": {
@@ -704,10 +868,10 @@
         "name": "Second cavity – Sound detected"
       },
       "listening": {
-        "name": "Sound detection"
+        "name": "Sound detection feature"
       },
       "second_listening": {
-        "name": "Second cavity – Sound detection"
+        "name": "Second cavity – Sound detection feature"
       },
       "child_lock": {
         "name": "Child lock"
@@ -716,16 +880,16 @@
         "name": "Second cavity – Child lock"
       },
       "auto_open": {
-        "name": "Automatic opening"
+        "name": "Automatic door opening after cycle"
       },
       "second_auto_open": {
-        "name": "Second cavity – Automatic opening"
+        "name": "Second cavity – Automatic door opening after cycle"
       },
       "lamp": {
-        "name": "Light"
+        "name": "Light status"
       },
       "second_lamp": {
-        "name": "Second cavity – Light"
+        "name": "Second cavity – Light status"
       }
     },
     "select": {

@@ -8,18 +8,18 @@ from homeassistant.const import EntityCategory
 from homeassistant.util.dt import utc_from_timestamp,parse_datetime
 from .account import account_ready
 from . import DOMAIN
-from .names import device_name
+from .names import device_name, reading_key
 from .binary_sensor import BINARY
 
-LABELS={"volume":"Głośność","mute":"Wyciszenie","source":"Źródło","illuminance":"Natężenie światła","sound":"Dźwięk","playback":"Odtwarzanie","mode":"Stan pracy","phase":"Etap programu","end":"Planowane zakończenie",
-        "target":"Temperatura zadana","temperature":"Temperatura","power":"Zasilanie",
-        "remote":"Smart Control","calls":"Dzisiejsze wywołania (UTC)",
-        "quota":"Przekroczenia limitu","status":"Stan połączenia","last_ok":"Ostatni udany odczyt"}
+LABELS={"volume":"Głośność","mute":"Wyciszenie","source":"Źródło","illuminance":"Natężenie oświetlenia","sound":"Poziom ciśnienia akustycznego","playback":"Odtwarzanie","mode":"Stan pracy","phase":"Etap programu","end":"Przewidywane zakończenie",
+        "target":"Temperatura zadana","temperature":"Temperatura w komorze","power":"Zasilanie",
+        "remote":"Zezwolenie na zdalne sterowanie","calls":"Wywołania dodatku dzisiaj (UTC)",
+        "quota":"Błędy limitu SmartThings (łącznie)","status":"Stan dodatku","last_ok":"Ostatnia udana operacja"}
 
-LABELS.update(last_command="Ostatnie polecenie",budget="Dzienny limit wywołań",progress="Postęp",remaining="Pozostały czas",program="Program",
-    brightness="Poziom jasności",microwave="Moc mikrofal",watts="Pobór mocy",
-    channel="Kanał",water_temp="Temperatura wody",rpm="Wirowanie",rinses="Płukania",
-    dry_level="Poziom suszenia",humidity="Wilgotność")
+LABELS.update(last_command="Wynik ostatniego polecenia",budget="Dzienny limit wywołań dodatku",progress="Postęp według urządzenia",remaining="Szacowany czas do końca",program="Wybrany program",
+    brightness="Jasność względna",microwave="Ustawiona moc mikrofal",watts="Pobór mocy",
+    channel="Kanał",water_temp="Ustawienie temperatury wody",rpm="Ustawienie wirowania",rinses="Ustawiona liczba płukań",
+    dry_level="Ustawiony poziom suszenia",humidity="Wilgotność względna")
 MEASUREMENTS={
     "temperature":("temperature","°C"),"target":("temperature","°C"),
     "illuminance":("illuminance","lx"),"remaining":("duration","min"),
@@ -101,7 +101,8 @@ class Reading(CoordinatorEntity,SensorEntity):
         super().__init__(coord)
         self.device,self.part,self.key=device,part,key
         self._attr_unique_id=f"{device}_{part}_{key}"
-        self._attr_translation_key=("second_" if part=="cavity-01" else "")+key
+        profile=coord.data["devices"].get(device,{}).get("profile")
+        self._attr_translation_key=reading_key(profile,part,key)
         if device=="bridge":
             self._attr_entity_category=EntityCategory.DIAGNOSTIC
             name="ST Companion"

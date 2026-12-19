@@ -9,11 +9,11 @@ from .names import device_name
 
 BINARY={
     "door":("Drzwi","door","mdi:door"),
-    "detected":("Wykrycie dźwięku","sound","mdi:waveform"),
-    "listening":("Detekcja dźwięku",None,"mdi:microphone"),
+    "detected":("Wykryto dźwięk","sound","mdi:waveform"),
+    "listening":("Funkcja wykrywania dźwięku",None,"mdi:microphone"),
     "child_lock":("Blokada rodzicielska",None,"mdi:lock"),
-    "auto_open":("Automatyczne otwieranie",None,"mdi:door-open"),
-    "lamp":("Oświetlenie","light","mdi:lightbulb"),
+    "auto_open":("Automatyczne otwieranie po cyklu",None,"mdi:door-open"),
+    "lamp":("Stan oświetlenia","light","mdi:lightbulb"),
 }
 
 async def async_setup_entry(hass,entry,async_add_entities):

@@ -24,3 +24,12 @@ def attribute_name(path, language="pl"):
     if part == "main":
         return label
     return (("Druga komora" if language=="pl" else "Second cavity") if part == "cavity-01" else part) + " – " + label
+
+
+def reading_key(profile, part, key):
+    """Choose wording by profile, independently of the registry's unique ID."""
+    if part == "cavity-01":
+        return "second_" + key
+    if (profile, key) in {("light", "mode"), ("audio", "mode"), ("audio", "power")}:
+        return f"{profile}_{key}"
+    return key

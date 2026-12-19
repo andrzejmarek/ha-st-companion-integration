@@ -1,3 +1,9 @@
+## 0.7.0
+
+- Install the app from its custom repository through Supervisor after confirmation. Discover and reuse existing apps, including stopped instances.
+- Pair automatically or use a one-time code. Reconfigure without deleting the entry or changing entity IDs.
+- Clarify English and Polish sensor names, status values and remaining cycle times.
+
 ## 0.6.2
 
 - Mark device readings, refresh buttons and controls unavailable while the Samsung session is signed out or requires authentication.
