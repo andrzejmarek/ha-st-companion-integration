@@ -7,8 +7,8 @@ This custom integration brings selected SmartThings devices into Home Assistant.
 ## Installation
 
 1. Install and [pair the app](https://github.com/andrzejmarek/ha-st-companion-addon#pairing). Sign in, select your devices and check that readings appear in the app.
-2. [Add this repository to HACS](https://my.home-assistant.io/redirect/hacs_repository/?owner=andrzejmarek&repository=ha-st-companion-integration&category=integration) or open **HACS → Custom repositories**. Paste `https://github.com/andrzejmarek/ha-st-companion-integration` and choose **Integration**.
-3. Download **ST Companion** in HACS, check your configuration and restart Home Assistant.
+2. Open **Settings → Marketplace → Menu → Custom repositories → Add from link**. Paste `https://github.com/andrzejmarek/ha-st-companion-integration` and choose **Integration** if prompted. On systems with HACS, use **HACS → Custom repositories** instead.
+3. Download **ST Companion**, check your configuration and restart Home Assistant.
 4. Open **Settings → Devices & services → Add integration** and search for **ST Companion**. Add one entry per Home Assistant installation.
 
 ## What appears in Home Assistant
