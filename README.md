@@ -10,7 +10,7 @@ This custom integration brings selected SmartThings devices into Home Assistant.
 2. Open **Settings → Marketplace → Menu → Custom repositories → Add from link**. Paste `https://github.com/andrzejmarek/ha-st-companion-integration` and choose **Integration** if prompted. On systems with HACS, use **HACS → Custom repositories** instead.
 3. Download **ST Companion**, check your configuration and restart Home Assistant.
 4. Open **Settings → Devices & services → Add integration** and search for **ST Companion**. Add one entry per Home Assistant installation.
-5. In the app, open **Settings → Pair with Home Assistant → Generate code**. Paste the one-time code into the setup form within five minutes. A valid existing pairing is reused automatically.
+5. In step 4 of the app wizard, choose **Generate code**. You can also use **Settings → Pair with Home Assistant → Generate code**. Paste the one-time code into the setup form within five minutes. A valid existing pairing is reused automatically.
 
 To pair again, open the existing entry’s menu in **Devices & services → ST Companion** and choose **Reconfigure**. Generate a new code in the app. Do not remove the integration first.
 
@@ -19,6 +19,8 @@ To pair again, open the existing entry’s menu in **Devices & services → ST C
 Depending on reported capabilities, devices can expose sensors, binary sensors, buttons, switches, lights, selectors, numbers and media players. Select additional reported attributes in the app. Device names follow your account. The interface and standard entity labels support English and Polish. Vendor attribute paths and raw values remain unchanged.
 
 **Refresh** requests a new read. Commands affect real devices. Availability depends on device state, model, remote control settings and Samsung permissions. Review permissions before exposing entities to automations or voice assistants.
+
+If the app is signed out or waiting for Samsung sign-in, device entities become unavailable. Diagnostics remain visible. Reconnect in the app under **Settings → Samsung account**. Pairing is separate and can be verified in step 4 of the app wizard.
 
 ## Troubleshooting
 

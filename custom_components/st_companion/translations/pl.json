@@ -8,14 +8,14 @@
     "step": {
       "user": {
         "title": "ST Companion",
-        "description": "W dodatku ST Companion otwórz Ustawienia → Parowanie z Home Assistant → Wygeneruj kod. Wklej go tutaj w ciągu 5 minut.",
+        "description": "W aplikacji ST Companion wybierz „Wygeneruj kod” w kroku 4 kreatora lub w Ustawieniach w sekcji „Parowanie z Home Assistant”. Wklej kod tutaj w ciągu 5 minut.",
         "data": {
           "code": "Jednorazowy kod parowania"
         }
       },
       "reconfigure": {
         "title": "ST Companion",
-        "description": "W dodatku ST Companion otwórz Ustawienia → Parowanie z Home Assistant → Wygeneruj kod. Wklej go tutaj w ciągu 5 minut.",
+        "description": "W aplikacji ST Companion wybierz „Wygeneruj kod” w kroku 4 kreatora lub w Ustawieniach w sekcji „Parowanie z Home Assistant”. Wklej kod tutaj w ciągu 5 minut.",
         "data": {
           "code": "Jednorazowy kod parowania"
         }

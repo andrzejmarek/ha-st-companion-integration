@@ -7,6 +7,7 @@ from homeassistant.exceptions import HomeAssistantError
 from homeassistant.helpers.device_registry import DeviceInfo
 from homeassistant.helpers.update_coordinator import CoordinatorEntity
 
+from .account import account_ready
 from . import DOMAIN
 from .native import Native,register,problem
 
@@ -48,7 +49,7 @@ class Refresh(CoordinatorEntity,ButtonEntity):
     @property
     def available(self):
         rows=self.coordinator.data["devices"]
-        return super().available and bool(rows) and (self.key=="all" or self.key in rows)
+        return super().available and account_ready(self.coordinator.data) and bool(rows) and (self.key=="all" or self.key in rows)
 
     async def async_press(self):
         data=self.coordinator.data

@@ -8,14 +8,14 @@
     "step": {
       "user": {
         "title": "ST Companion",
-        "description": "Open the ST Companion app and select Settings → Pair with Home Assistant → Generate code. Paste it here within 5 minutes.",
+        "description": "In the ST Companion app, choose Generate code in step 4 of the setup wizard or under Settings → Pair with Home Assistant. Paste the code here within 5 minutes.",
         "data": {
           "code": "One-time pairing code"
         }
       },
       "reconfigure": {
         "title": "ST Companion",
-        "description": "Open the ST Companion app and select Settings → Pair with Home Assistant → Generate code. Paste it here within 5 minutes.",
+        "description": "In the ST Companion app, choose Generate code in step 4 of the setup wizard or under Settings → Pair with Home Assistant. Paste the code here within 5 minutes.",
         "data": {
           "code": "One-time pairing code"
         }

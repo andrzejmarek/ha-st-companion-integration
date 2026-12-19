@@ -13,6 +13,7 @@ from homeassistant.helpers.device_registry import DeviceInfo
 from homeassistant.helpers.update_coordinator import CoordinatorEntity
 from homeassistant.core import callback
 
+from .account import account_ready
 from . import DOMAIN
 from .names import device_name
 
@@ -100,7 +101,7 @@ class Native(CoordinatorEntity):
 
     @property
     def available(self):
-        return (super().available and bool(self.spec) and not self.row.get("offline")
+        return (super().available and account_ready(self.coordinator.data) and bool(self.spec) and not self.row.get("offline")
                 and time.time()<self.row.get("next",0)+120 and
                 self.coordinator.data.get("status") not in ("authorization","budget","login","429"))
 

@@ -1,3 +1,8 @@
+## 0.6.2
+
+- Mark device readings, refresh buttons and controls unavailable while the Samsung session is signed out or requires authentication.
+- Keep bridge diagnostics, pairing and existing entity IDs. Compatible with app 0.6.1.
+
 ## 0.6.1
 
 - Close the pending local snapshot request before unloading or reconfiguring an entry.

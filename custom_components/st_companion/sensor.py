@@ -6,6 +6,7 @@ from homeassistant.helpers.update_coordinator import CoordinatorEntity
 from homeassistant.helpers.device_registry import DeviceInfo
 from homeassistant.const import EntityCategory
 from homeassistant.util.dt import utc_from_timestamp,parse_datetime
+from .account import account_ready
 from . import DOMAIN
 from .names import device_name
 from .binary_sensor import BINARY
@@ -120,7 +121,7 @@ class Reading(CoordinatorEntity,SensorEntity):
         if not super().available or self.device=="bridge":
             return super().available
         item=self.coordinator.data["devices"].get(self.device,{})
-        return self.part in item.get("parts",{}) and time.time()<item.get("next",0)+120
+        return account_ready(self.coordinator.data) and self.part in item.get("parts",{}) and time.time()<item.get("next",0)+120
 
     @property
     def native_value(self):
@@ -167,7 +168,7 @@ class Attribute(CoordinatorEntity,SensorEntity):
     @property
     def available(self):
         item=self.coordinator.data["devices"].get(self.device,{})
-        return super().available and not item.get("offline") and time.time()<item.get("next",0)+120 and bool(self.row)
+        return super().available and account_ready(self.coordinator.data) and not item.get("offline") and time.time()<item.get("next",0)+120 and bool(self.row)
 
     @property
     def native_value(self):

@@ -3,6 +3,7 @@ import time
 from homeassistant.components.binary_sensor import BinarySensorEntity
 from homeassistant.helpers.device_registry import DeviceInfo
 from homeassistant.helpers.update_coordinator import CoordinatorEntity
+from .account import account_ready
 from . import DOMAIN
 from .names import device_name
 
@@ -49,4 +50,4 @@ class BinaryReading(CoordinatorEntity,BinarySensorEntity):
     @property
     def available(self):
         item=self.coordinator.data["devices"].get(self.device,{})
-        return super().available and self.is_on is not None and time.time()<item.get("next",0)+120
+        return super().available and account_ready(self.coordinator.data) and self.is_on is not None and time.time()<item.get("next",0)+120
