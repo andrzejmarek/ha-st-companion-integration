@@ -1,0 +1,1063 @@
+{
+  "config": {
+    "abort": {
+      "already_configured": "ST Companion is already configured.",
+      "app_offline": "Start the ST Companion app and check the pairing key and protocol version."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "volume": {
+        "name": "Volume"
+      },
+      "second_volume": {
+        "name": "Second cavity – Volume"
+      },
+      "mute": {
+        "name": "Mute",
+        "state": {
+          "429": "Rate limit cooldown",
+          "on": "On",
+          "off": "Off",
+          "ready": "Waiting for a reading",
+          "stop": "Stopped",
+          "run": "Running",
+          "running": "Running",
+          "active": "Active",
+          "idle": "Idle",
+          "paused": "Paused",
+          "pause": "Paused",
+          "detected": "Sound detected",
+          "disabled": "Detection disabled",
+          "eco": "Eco",
+          "unknown": "State not confirmed",
+          "online": "Online",
+          "muted": "Muted",
+          "unmuted": "Unmuted",
+          "wash": "Washing",
+          "dry": "Drying",
+          "rinse": "Rinsing",
+          "finish": "Finished",
+          "rechecking": "Rechecking after mismatch",
+          "superseded": "Superseded by a newer setting",
+          "denied": "Rejected by Samsung",
+          "sent": "Sent · waiting for a reading",
+          "matched": "State confirmed",
+          "different": "State mismatch",
+          "authorization": "Sign-in required",
+          "cli_error": "CLI error",
+          "unconfirmed": "Delivery not confirmed",
+          "timeout": "Request timed out",
+          "ok": "Connected",
+          "internal": "Processing error",
+          "reading": "Fetching",
+          "login": "Signing in",
+          "budget": "Daily limit",
+          "queued": "Queued",
+          "sending": "Sending"
+        }
+      },
+      "second_mute": {
+        "name": "Second cavity – Mute",
+        "state": {
+          "429": "Rate limit cooldown",
+          "on": "On",
+          "off": "Off",
+          "ready": "Waiting for a reading",
+          "stop": "Stopped",
+          "run": "Running",
+          "running": "Running",
+          "active": "Active",
+          "idle": "Idle",
+          "paused": "Paused",
+          "pause": "Paused",
+          "detected": "Sound detected",
+          "disabled": "Detection disabled",
+          "eco": "Eco",
+          "unknown": "State not confirmed",
+          "online": "Online",
+          "muted": "Muted",
+          "unmuted": "Unmuted",
+          "wash": "Washing",
+          "dry": "Drying",
+          "rinse": "Rinsing",
+          "finish": "Finished",
+          "rechecking": "Rechecking after mismatch",
+          "superseded": "Superseded by a newer setting",
+          "denied": "Rejected by Samsung",
+          "sent": "Sent · waiting for a reading",
+          "matched": "State confirmed",
+          "different": "State mismatch",
+          "authorization": "Sign-in required",
+          "cli_error": "CLI error",
+          "unconfirmed": "Delivery not confirmed",
+          "timeout": "Request timed out",
+          "ok": "Connected",
+          "internal": "Processing error",
+          "reading": "Fetching",
+          "login": "Signing in",
+          "budget": "Daily limit",
+          "queued": "Queued",
+          "sending": "Sending"
+        }
+      },
+      "source": {
+        "name": "Source"
+      },
+      "second_source": {
+        "name": "Second cavity – Source"
+      },
+      "illuminance": {
+        "name": "Illuminance"
+      },
+      "second_illuminance": {
+        "name": "Second cavity – Illuminance"
+      },
+      "sound": {
+        "name": "Sound"
+      },
+      "second_sound": {
+        "name": "Second cavity – Sound"
+      },
+      "playback": {
+        "name": "Playback",
+        "state": {
+          "429": "Rate limit cooldown",
+          "on": "On",
+          "off": "Off",
+          "ready": "Waiting for a reading",
+          "stop": "Stopped",
+          "run": "Running",
+          "running": "Running",
+          "active": "Active",
+          "idle": "Idle",
+          "paused": "Paused",
+          "pause": "Paused",
+          "detected": "Sound detected",
+          "disabled": "Detection disabled",
+          "eco": "Eco",
+          "unknown": "State not confirmed",
+          "online": "Online",
+          "muted": "Muted",
+          "unmuted": "Unmuted",
+          "wash": "Washing",
+          "dry": "Drying",
+          "rinse": "Rinsing",
+          "finish": "Finished",
+          "rechecking": "Rechecking after mismatch",
+          "superseded": "Superseded by a newer setting",
+          "denied": "Rejected by Samsung",
+          "sent": "Sent · waiting for a reading",
+          "matched": "State confirmed",
+          "different": "State mismatch",
+          "authorization": "Sign-in required",
+          "cli_error": "CLI error",
+          "unconfirmed": "Delivery not confirmed",
+          "timeout": "Request timed out",
+          "ok": "Connected",
+          "internal": "Processing error",
+          "reading": "Fetching",
+          "login": "Signing in",
+          "budget": "Daily limit",
+          "queued": "Queued",
+          "sending": "Sending"
+        }
+      },
+      "second_playback": {
+        "name": "Second cavity – Playback",
+        "state": {
+          "429": "Rate limit cooldown",
+          "on": "On",
+          "off": "Off",
+          "ready": "Waiting for a reading",
+          "stop": "Stopped",
+          "run": "Running",
+          "running": "Running",
+          "active": "Active",
+          "idle": "Idle",
+          "paused": "Paused",
+          "pause": "Paused",
+          "detected": "Sound detected",
+          "disabled": "Detection disabled",
+          "eco": "Eco",
+          "unknown": "State not confirmed",
+          "online": "Online",
+          "muted": "Muted",
+          "unmuted": "Unmuted",
+          "wash": "Washing",
+          "dry": "Drying",
+          "rinse": "Rinsing",
+          "finish": "Finished",
+          "rechecking": "Rechecking after mismatch",
+          "superseded": "Superseded by a newer setting",
+          "denied": "Rejected by Samsung",
+          "sent": "Sent · waiting for a reading",
+          "matched": "State confirmed",
+          "different": "State mismatch",
+          "authorization": "Sign-in required",
+          "cli_error": "CLI error",
+          "unconfirmed": "Delivery not confirmed",
+          "timeout": "Request timed out",
+          "ok": "Connected",
+          "internal": "Processing error",
+          "reading": "Fetching",
+          "login": "Signing in",
+          "budget": "Daily limit",
+          "queued": "Queued",
+          "sending": "Sending"
+        }
+      },
+      "mode": {
+        "name": "Operating state",
+        "state": {
+          "429": "Rate limit cooldown",
+          "on": "On",
+          "off": "Off",
+          "ready": "Waiting for a reading",
+          "stop": "Stopped",
+          "run": "Running",
+          "running": "Running",
+          "active": "Active",
+          "idle": "Idle",
+          "paused": "Paused",
+          "pause": "Paused",
+          "detected": "Sound detected",
+          "disabled": "Detection disabled",
+          "eco": "Eco",
+          "unknown": "State not confirmed",
+          "online": "Online",
+          "muted": "Muted",
+          "unmuted": "Unmuted",
+          "wash": "Washing",
+          "dry": "Drying",
+          "rinse": "Rinsing",
+          "finish": "Finished",
+          "rechecking": "Rechecking after mismatch",
+          "superseded": "Superseded by a newer setting",
+          "denied": "Rejected by Samsung",
+          "sent": "Sent · waiting for a reading",
+          "matched": "State confirmed",
+          "different": "State mismatch",
+          "authorization": "Sign-in required",
+          "cli_error": "CLI error",
+          "unconfirmed": "Delivery not confirmed",
+          "timeout": "Request timed out",
+          "ok": "Connected",
+          "internal": "Processing error",
+          "reading": "Fetching",
+          "login": "Signing in",
+          "budget": "Daily limit",
+          "queued": "Queued",
+          "sending": "Sending"
+        }
+      },
+      "second_mode": {
+        "name": "Second cavity – Operating state",
+        "state": {
+          "429": "Rate limit cooldown",
+          "on": "On",
+          "off": "Off",
+          "ready": "Waiting for a reading",
+          "stop": "Stopped",
+          "run": "Running",
+          "running": "Running",
+          "active": "Active",
+          "idle": "Idle",
+          "paused": "Paused",
+          "pause": "Paused",
+          "detected": "Sound detected",
+          "disabled": "Detection disabled",
+          "eco": "Eco",
+          "unknown": "State not confirmed",
+          "online": "Online",
+          "muted": "Muted",
+          "unmuted": "Unmuted",
+          "wash": "Washing",
+          "dry": "Drying",
+          "rinse": "Rinsing",
+          "finish": "Finished",
+          "rechecking": "Rechecking after mismatch",
+          "superseded": "Superseded by a newer setting",
+          "denied": "Rejected by Samsung",
+          "sent": "Sent · waiting for a reading",
+          "matched": "State confirmed",
+          "different": "State mismatch",
+          "authorization": "Sign-in required",
+          "cli_error": "CLI error",
+          "unconfirmed": "Delivery not confirmed",
+          "timeout": "Request timed out",
+          "ok": "Connected",
+          "internal": "Processing error",
+          "reading": "Fetching",
+          "login": "Signing in",
+          "budget": "Daily limit",
+          "queued": "Queued",
+          "sending": "Sending"
+        }
+      },
+      "phase": {
+        "name": "Program phase",
+        "state": {
+          "429": "Rate limit cooldown",
+          "on": "On",
+          "off": "Off",
+          "ready": "Waiting for a reading",
+          "stop": "Stopped",
+          "run": "Running",
+          "running": "Running",
+          "active": "Active",
+          "idle": "Idle",
+          "paused": "Paused",
+          "pause": "Paused",
+          "detected": "Sound detected",
+          "disabled": "Detection disabled",
+          "eco": "Eco",
+          "unknown": "State not confirmed",
+          "online": "Online",
+          "muted": "Muted",
+          "unmuted": "Unmuted",
+          "wash": "Washing",
+          "dry": "Drying",
+          "rinse": "Rinsing",
+          "finish": "Finished",
+          "rechecking": "Rechecking after mismatch",
+          "superseded": "Superseded by a newer setting",
+          "denied": "Rejected by Samsung",
+          "sent": "Sent · waiting for a reading",
+          "matched": "State confirmed",
+          "different": "State mismatch",
+          "authorization": "Sign-in required",
+          "cli_error": "CLI error",
+          "unconfirmed": "Delivery not confirmed",
+          "timeout": "Request timed out",
+          "ok": "Connected",
+          "internal": "Processing error",
+          "reading": "Fetching",
+          "login": "Signing in",
+          "budget": "Daily limit",
+          "queued": "Queued",
+          "sending": "Sending"
+        }
+      },
+      "second_phase": {
+        "name": "Second cavity – Program phase",
+        "state": {
+          "429": "Rate limit cooldown",
+          "on": "On",
+          "off": "Off",
+          "ready": "Waiting for a reading",
+          "stop": "Stopped",
+          "run": "Running",
+          "running": "Running",
+          "active": "Active",
+          "idle": "Idle",
+          "paused": "Paused",
+          "pause": "Paused",
+          "detected": "Sound detected",
+          "disabled": "Detection disabled",
+          "eco": "Eco",
+          "unknown": "State not confirmed",
+          "online": "Online",
+          "muted": "Muted",
+          "unmuted": "Unmuted",
+          "wash": "Washing",
+          "dry": "Drying",
+          "rinse": "Rinsing",
+          "finish": "Finished",
+          "rechecking": "Rechecking after mismatch",
+          "superseded": "Superseded by a newer setting",
+          "denied": "Rejected by Samsung",
+          "sent": "Sent · waiting for a reading",
+          "matched": "State confirmed",
+          "different": "State mismatch",
+          "authorization": "Sign-in required",
+          "cli_error": "CLI error",
+          "unconfirmed": "Delivery not confirmed",
+          "timeout": "Request timed out",
+          "ok": "Connected",
+          "internal": "Processing error",
+          "reading": "Fetching",
+          "login": "Signing in",
+          "budget": "Daily limit",
+          "queued": "Queued",
+          "sending": "Sending"
+        }
+      },
+      "end": {
+        "name": "Estimated completion"
+      },
+      "second_end": {
+        "name": "Second cavity – Estimated completion"
+      },
+      "target": {
+        "name": "Target temperature"
+      },
+      "second_target": {
+        "name": "Second cavity – Target temperature"
+      },
+      "temperature": {
+        "name": "Temperature"
+      },
+      "second_temperature": {
+        "name": "Second cavity – Temperature"
+      },
+      "power": {
+        "name": "Power",
+        "state": {
+          "429": "Rate limit cooldown",
+          "on": "On",
+          "off": "Off",
+          "ready": "Waiting for a reading",
+          "stop": "Stopped",
+          "run": "Running",
+          "running": "Running",
+          "active": "Active",
+          "idle": "Idle",
+          "paused": "Paused",
+          "pause": "Paused",
+          "detected": "Sound detected",
+          "disabled": "Detection disabled",
+          "eco": "Eco",
+          "unknown": "State not confirmed",
+          "online": "Online",
+          "muted": "Muted",
+          "unmuted": "Unmuted",
+          "wash": "Washing",
+          "dry": "Drying",
+          "rinse": "Rinsing",
+          "finish": "Finished",
+          "rechecking": "Rechecking after mismatch",
+          "superseded": "Superseded by a newer setting",
+          "denied": "Rejected by Samsung",
+          "sent": "Sent · waiting for a reading",
+          "matched": "State confirmed",
+          "different": "State mismatch",
+          "authorization": "Sign-in required",
+          "cli_error": "CLI error",
+          "unconfirmed": "Delivery not confirmed",
+          "timeout": "Request timed out",
+          "ok": "Connected",
+          "internal": "Processing error",
+          "reading": "Fetching",
+          "login": "Signing in",
+          "budget": "Daily limit",
+          "queued": "Queued",
+          "sending": "Sending"
+        }
+      },
+      "second_power": {
+        "name": "Second cavity – Power",
+        "state": {
+          "429": "Rate limit cooldown",
+          "on": "On",
+          "off": "Off",
+          "ready": "Waiting for a reading",
+          "stop": "Stopped",
+          "run": "Running",
+          "running": "Running",
+          "active": "Active",
+          "idle": "Idle",
+          "paused": "Paused",
+          "pause": "Paused",
+          "detected": "Sound detected",
+          "disabled": "Detection disabled",
+          "eco": "Eco",
+          "unknown": "State not confirmed",
+          "online": "Online",
+          "muted": "Muted",
+          "unmuted": "Unmuted",
+          "wash": "Washing",
+          "dry": "Drying",
+          "rinse": "Rinsing",
+          "finish": "Finished",
+          "rechecking": "Rechecking after mismatch",
+          "superseded": "Superseded by a newer setting",
+          "denied": "Rejected by Samsung",
+          "sent": "Sent · waiting for a reading",
+          "matched": "State confirmed",
+          "different": "State mismatch",
+          "authorization": "Sign-in required",
+          "cli_error": "CLI error",
+          "unconfirmed": "Delivery not confirmed",
+          "timeout": "Request timed out",
+          "ok": "Connected",
+          "internal": "Processing error",
+          "reading": "Fetching",
+          "login": "Signing in",
+          "budget": "Daily limit",
+          "queued": "Queued",
+          "sending": "Sending"
+        }
+      },
+      "remote": {
+        "name": "Smart Control"
+      },
+      "second_remote": {
+        "name": "Second cavity – Smart Control"
+      },
+      "calls": {
+        "name": "Calls today (UTC)"
+      },
+      "quota": {
+        "name": "Rate limit events"
+      },
+      "status": {
+        "name": "Connection status",
+        "state": {
+          "429": "Rate limit cooldown",
+          "on": "On",
+          "off": "Off",
+          "ready": "Waiting for a reading",
+          "stop": "Stopped",
+          "run": "Running",
+          "running": "Running",
+          "active": "Active",
+          "idle": "Idle",
+          "paused": "Paused",
+          "pause": "Paused",
+          "detected": "Sound detected",
+          "disabled": "Detection disabled",
+          "eco": "Eco",
+          "unknown": "State not confirmed",
+          "online": "Online",
+          "muted": "Muted",
+          "unmuted": "Unmuted",
+          "wash": "Washing",
+          "dry": "Drying",
+          "rinse": "Rinsing",
+          "finish": "Finished",
+          "rechecking": "Rechecking after mismatch",
+          "superseded": "Superseded by a newer setting",
+          "denied": "Rejected by Samsung",
+          "sent": "Sent · waiting for a reading",
+          "matched": "State confirmed",
+          "different": "State mismatch",
+          "authorization": "Sign-in required",
+          "cli_error": "CLI error",
+          "unconfirmed": "Delivery not confirmed",
+          "timeout": "Request timed out",
+          "ok": "Connected",
+          "internal": "Processing error",
+          "reading": "Fetching",
+          "login": "Signing in",
+          "budget": "Daily limit",
+          "queued": "Queued",
+          "sending": "Sending"
+        }
+      },
+      "last_ok": {
+        "name": "Last successful read"
+      },
+      "last_command": {
+        "name": "Last command",
+        "state": {
+          "429": "Rate limit cooldown",
+          "on": "On",
+          "off": "Off",
+          "ready": "Waiting for a reading",
+          "stop": "Stopped",
+          "run": "Running",
+          "running": "Running",
+          "active": "Active",
+          "idle": "Idle",
+          "paused": "Paused",
+          "pause": "Paused",
+          "detected": "Sound detected",
+          "disabled": "Detection disabled",
+          "eco": "Eco",
+          "unknown": "State not confirmed",
+          "online": "Online",
+          "muted": "Muted",
+          "unmuted": "Unmuted",
+          "wash": "Washing",
+          "dry": "Drying",
+          "rinse": "Rinsing",
+          "finish": "Finished",
+          "rechecking": "Rechecking after mismatch",
+          "superseded": "Superseded by a newer setting",
+          "denied": "Rejected by Samsung",
+          "sent": "Sent · waiting for a reading",
+          "matched": "State confirmed",
+          "different": "State mismatch",
+          "authorization": "Sign-in required",
+          "cli_error": "CLI error",
+          "unconfirmed": "Delivery not confirmed",
+          "timeout": "Request timed out",
+          "ok": "Connected",
+          "internal": "Processing error",
+          "reading": "Fetching",
+          "login": "Signing in",
+          "budget": "Daily limit",
+          "queued": "Queued",
+          "sending": "Sending"
+        }
+      },
+      "budget": {
+        "name": "Daily call limit"
+      },
+      "progress": {
+        "name": "Progress"
+      },
+      "second_progress": {
+        "name": "Second cavity – Progress"
+      },
+      "remaining": {
+        "name": "Time remaining"
+      },
+      "second_remaining": {
+        "name": "Second cavity – Time remaining"
+      },
+      "program": {
+        "name": "Program"
+      },
+      "second_program": {
+        "name": "Second cavity – Program"
+      },
+      "brightness": {
+        "name": "Brightness"
+      },
+      "second_brightness": {
+        "name": "Second cavity – Brightness"
+      },
+      "microwave": {
+        "name": "Microwave power"
+      },
+      "second_microwave": {
+        "name": "Second cavity – Microwave power"
+      },
+      "watts": {
+        "name": "Power draw"
+      },
+      "second_watts": {
+        "name": "Second cavity – Power draw"
+      },
+      "channel": {
+        "name": "Channel"
+      },
+      "second_channel": {
+        "name": "Second cavity – Channel"
+      },
+      "water_temp": {
+        "name": "Water temperature"
+      },
+      "second_water_temp": {
+        "name": "Second cavity – Water temperature"
+      },
+      "rpm": {
+        "name": "Spin speed"
+      },
+      "second_rpm": {
+        "name": "Second cavity – Spin speed"
+      },
+      "rinses": {
+        "name": "Rinses"
+      },
+      "second_rinses": {
+        "name": "Second cavity – Rinses"
+      },
+      "dry_level": {
+        "name": "Dryness"
+      },
+      "second_dry_level": {
+        "name": "Second cavity – Dryness"
+      },
+      "humidity": {
+        "name": "Humidity"
+      },
+      "second_humidity": {
+        "name": "Second cavity – Humidity"
+      }
+    },
+    "binary_sensor": {
+      "door": {
+        "name": "Door"
+      },
+      "second_door": {
+        "name": "Second cavity – Door"
+      },
+      "detected": {
+        "name": "Sound detected"
+      },
+      "second_detected": {
+        "name": "Second cavity – Sound detected"
+      },
+      "listening": {
+        "name": "Sound detection"
+      },
+      "second_listening": {
+        "name": "Second cavity – Sound detection"
+      },
+      "child_lock": {
+        "name": "Child lock"
+      },
+      "second_child_lock": {
+        "name": "Second cavity – Child lock"
+      },
+      "auto_open": {
+        "name": "Automatic opening"
+      },
+      "second_auto_open": {
+        "name": "Second cavity – Automatic opening"
+      },
+      "lamp": {
+        "name": "Light"
+      },
+      "second_lamp": {
+        "name": "Second cavity – Light"
+      }
+    },
+    "select": {
+      "mode": {
+        "name": "Cooking mode",
+        "state": {
+          "convection": "Convection",
+          "conventional": "Conventional",
+          "large_grill": "Large grill",
+          "small_grill": "Small grill",
+          "keep_warm": "Keep warm",
+          "bottom": "Bottom heat",
+          "eco_convection": "Eco convection",
+          "steam_cook": "Steam cook",
+          "defrost": "Defrost",
+          "steam_convection": "Steam convection",
+          "fan_grill": "Fan grill",
+          "top_heat_pluse_convection": "Top heat and convection",
+          "bottom_heat_pluse_convection": "Bottom heat and convection",
+          "bottom_convection": "Bottom heat and convection",
+          "prove_dough": "Proof dough",
+          "pizza_cook": "Pizza",
+          "drying": "Drying",
+          "air_fryer": "Air fry",
+          "auto": "Automatic",
+          "eco": "Eco",
+          "intensive": "Intensive",
+          "delicate": "Delicate",
+          "express": "Express",
+          "pre_wash": "Prewash",
+          "self_clean": "Self-clean",
+          "extra_silence": "Quiet",
+          "lower": "Lower rack",
+          "upper": "Upper rack",
+          "all": "All"
+        }
+      },
+      "second_mode": {
+        "name": "Second cavity – Cooking mode",
+        "state": {
+          "convection": "Convection",
+          "conventional": "Conventional",
+          "large_grill": "Large grill",
+          "small_grill": "Small grill",
+          "keep_warm": "Keep warm",
+          "bottom": "Bottom heat",
+          "eco_convection": "Eco convection",
+          "steam_cook": "Steam cook",
+          "defrost": "Defrost",
+          "steam_convection": "Steam convection",
+          "fan_grill": "Fan grill",
+          "top_heat_pluse_convection": "Top heat and convection",
+          "bottom_heat_pluse_convection": "Bottom heat and convection",
+          "bottom_convection": "Bottom heat and convection",
+          "prove_dough": "Proof dough",
+          "pizza_cook": "Pizza",
+          "drying": "Drying",
+          "air_fryer": "Air fry",
+          "auto": "Automatic",
+          "eco": "Eco",
+          "intensive": "Intensive",
+          "delicate": "Delicate",
+          "express": "Express",
+          "pre_wash": "Prewash",
+          "self_clean": "Self-clean",
+          "extra_silence": "Quiet",
+          "lower": "Lower rack",
+          "upper": "Upper rack",
+          "all": "All"
+        }
+      },
+      "microwave": {
+        "name": "Set microwave power"
+      },
+      "second_microwave": {
+        "name": "Second cavity – Set microwave power"
+      },
+      "course": {
+        "name": "Select program",
+        "state": {
+          "convection": "Convection",
+          "conventional": "Conventional",
+          "large_grill": "Large grill",
+          "small_grill": "Small grill",
+          "keep_warm": "Keep warm",
+          "bottom": "Bottom heat",
+          "eco_convection": "Eco convection",
+          "steam_cook": "Steam cook",
+          "defrost": "Defrost",
+          "steam_convection": "Steam convection",
+          "fan_grill": "Fan grill",
+          "top_heat_pluse_convection": "Top heat and convection",
+          "bottom_heat_pluse_convection": "Bottom heat and convection",
+          "bottom_convection": "Bottom heat and convection",
+          "prove_dough": "Proof dough",
+          "pizza_cook": "Pizza",
+          "drying": "Drying",
+          "air_fryer": "Air fry",
+          "auto": "Automatic",
+          "eco": "Eco",
+          "intensive": "Intensive",
+          "delicate": "Delicate",
+          "express": "Express",
+          "pre_wash": "Prewash",
+          "self_clean": "Self-clean",
+          "extra_silence": "Quiet",
+          "lower": "Lower rack",
+          "upper": "Upper rack",
+          "all": "All"
+        }
+      },
+      "second_course": {
+        "name": "Second cavity – Select program",
+        "state": {
+          "convection": "Convection",
+          "conventional": "Conventional",
+          "large_grill": "Large grill",
+          "small_grill": "Small grill",
+          "keep_warm": "Keep warm",
+          "bottom": "Bottom heat",
+          "eco_convection": "Eco convection",
+          "steam_cook": "Steam cook",
+          "defrost": "Defrost",
+          "steam_convection": "Steam convection",
+          "fan_grill": "Fan grill",
+          "top_heat_pluse_convection": "Top heat and convection",
+          "bottom_heat_pluse_convection": "Bottom heat and convection",
+          "bottom_convection": "Bottom heat and convection",
+          "prove_dough": "Proof dough",
+          "pizza_cook": "Pizza",
+          "drying": "Drying",
+          "air_fryer": "Air fry",
+          "auto": "Automatic",
+          "eco": "Eco",
+          "intensive": "Intensive",
+          "delicate": "Delicate",
+          "express": "Express",
+          "pre_wash": "Prewash",
+          "self_clean": "Self-clean",
+          "extra_silence": "Quiet",
+          "lower": "Lower rack",
+          "upper": "Upper rack",
+          "all": "All"
+        }
+      },
+      "selected_zone": {
+        "name": "Wash zone",
+        "state": {
+          "convection": "Convection",
+          "conventional": "Conventional",
+          "large_grill": "Large grill",
+          "small_grill": "Small grill",
+          "keep_warm": "Keep warm",
+          "bottom": "Bottom heat",
+          "eco_convection": "Eco convection",
+          "steam_cook": "Steam cook",
+          "defrost": "Defrost",
+          "steam_convection": "Steam convection",
+          "fan_grill": "Fan grill",
+          "top_heat_pluse_convection": "Top heat and convection",
+          "bottom_heat_pluse_convection": "Bottom heat and convection",
+          "bottom_convection": "Bottom heat and convection",
+          "prove_dough": "Proof dough",
+          "pizza_cook": "Pizza",
+          "drying": "Drying",
+          "air_fryer": "Air fry",
+          "auto": "Automatic",
+          "eco": "Eco",
+          "intensive": "Intensive",
+          "delicate": "Delicate",
+          "express": "Express",
+          "pre_wash": "Prewash",
+          "self_clean": "Self-clean",
+          "extra_silence": "Quiet",
+          "lower": "Lower rack",
+          "upper": "Upper rack",
+          "all": "All"
+        }
+      },
+      "second_selected_zone": {
+        "name": "Second cavity – Wash zone",
+        "state": {
+          "convection": "Convection",
+          "conventional": "Conventional",
+          "large_grill": "Large grill",
+          "small_grill": "Small grill",
+          "keep_warm": "Keep warm",
+          "bottom": "Bottom heat",
+          "eco_convection": "Eco convection",
+          "steam_cook": "Steam cook",
+          "defrost": "Defrost",
+          "steam_convection": "Steam convection",
+          "fan_grill": "Fan grill",
+          "top_heat_pluse_convection": "Top heat and convection",
+          "bottom_heat_pluse_convection": "Bottom heat and convection",
+          "bottom_convection": "Bottom heat and convection",
+          "prove_dough": "Proof dough",
+          "pizza_cook": "Pizza",
+          "drying": "Drying",
+          "air_fryer": "Air fry",
+          "auto": "Automatic",
+          "eco": "Eco",
+          "intensive": "Intensive",
+          "delicate": "Delicate",
+          "express": "Express",
+          "pre_wash": "Prewash",
+          "self_clean": "Self-clean",
+          "extra_silence": "Quiet",
+          "lower": "Lower rack",
+          "upper": "Upper rack",
+          "all": "All"
+        }
+      }
+    },
+    "switch": {
+      "power": {
+        "name": "Device power"
+      },
+      "sensor_power": {
+        "name": "Sensor power"
+      },
+      "mute": {
+        "name": "Mute"
+      },
+      "auto": {
+        "name": "Automatic door opening"
+      },
+      "speed_booster": {
+        "name": "Speed boost"
+      },
+      "sanitize": {
+        "name": "Sanitize"
+      },
+      "listen": {
+        "name": "Sound analysis"
+      }
+    },
+    "button": {
+      "refresh": {
+        "name": "Refresh"
+      },
+      "refresh_all": {
+        "name": "Refresh all"
+      },
+      "start": {
+        "name": "Start"
+      },
+      "second_start": {
+        "name": "Second cavity – Start"
+      },
+      "start_heat": {
+        "name": "Start · press twice to confirm"
+      },
+      "second_start_heat": {
+        "name": "Second cavity – Start · press twice to confirm"
+      },
+      "pause": {
+        "name": "Pause"
+      },
+      "second_pause": {
+        "name": "Second cavity – Pause"
+      },
+      "stop": {
+        "name": "Stop"
+      },
+      "second_stop": {
+        "name": "Second cavity – Stop"
+      },
+      "next": {
+        "name": "Next source"
+      }
+    },
+    "light": {
+      "lamp": {
+        "name": "Cavity light"
+      },
+      "second_lamp": {
+        "name": "Second cavity – Cavity light"
+      }
+    },
+    "number": {
+      "target": {
+        "name": "Set temperature"
+      },
+      "second_target": {
+        "name": "Second cavity – Set temperature"
+      },
+      "time": {
+        "name": "Cooking time"
+      },
+      "second_time": {
+        "name": "Second cavity – Cooking time"
+      }
+    },
+    "media_player": {
+      "player": {
+        "name": "Media"
+      }
+    }
+  },
+  "exceptions": {
+    "429": {
+      "message": "Samsung rate limit reached."
+    },
+    "denied": {
+      "message": "Samsung rejected the command. Check Smart Control."
+    },
+    "busy": {
+      "message": "Another operation is in progress. Try again shortly."
+    },
+    "blocked": {
+      "message": "Check the connection and rate limit cooldown."
+    },
+    "budget": {
+      "message": "Insufficient calls for the command and verification."
+    },
+    "stale": {
+      "message": "Refresh the device data."
+    },
+    "confirm": {
+      "message": "Refresh and confirm the start again."
+    },
+    "invalid": {
+      "message": "Value outside the supported range."
+    },
+    "unavailable": {
+      "message": "Check the selected devices in the app."
+    },
+    "authorization": {
+      "message": "Samsung denied access. Check permissions and Smart Control."
+    },
+    "unknown": {
+      "message": "No confirmation. Check the device state before trying again."
+    },
+    "check_oven": {
+      "message": "Refresh the oven before starting."
+    },
+    "confirm_heat": {
+      "message": "Heating has not started. Check the cavity, time and temperature. Press again within 15 seconds to start."
+    },
+    "refresh_failed": {
+      "message": "Could not pass the refresh request to the app."
+    },
+    "refresh_blocked": {
+      "message": "Refresh unavailable · {status}"
+    },
+    "enable": {
+      "message": "Enable Smart Control on the appliance and refresh its state."
+    },
+    "range": {
+      "message": "Choose a mode with a temperature range first."
+    },
+    "door": {
+      "message": "Check mode, time, operating state and door closure."
+    }
+  }
+}

@@ -1,0 +1,1063 @@
+{
+  "config": {
+    "abort": {
+      "already_configured": "ST Companion jest już skonfigurowany.",
+      "app_offline": "Uruchom dodatek ST Companion i sprawdź klucz parowania oraz wersję protokołu."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "volume": {
+        "name": "Głośność"
+      },
+      "second_volume": {
+        "name": "Druga komora – Głośność"
+      },
+      "mute": {
+        "name": "Wyciszenie",
+        "state": {
+          "429": "Przerwa po limicie",
+          "on": "Włączone",
+          "off": "Wyłączone",
+          "ready": "Oczekiwanie na odczyt",
+          "stop": "Zatrzymano",
+          "run": "W trakcie",
+          "running": "W trakcie",
+          "active": "Aktywny",
+          "idle": "Bezczynny",
+          "paused": "Wstrzymano",
+          "pause": "Wstrzymano",
+          "detected": "Wykryto dźwięk",
+          "disabled": "Detekcja wyłączona",
+          "eco": "Eco",
+          "unknown": "Brak potwierdzenia stanu",
+          "online": "Online",
+          "muted": "Wyciszony",
+          "unmuted": "Dźwięk włączony",
+          "wash": "Mycie",
+          "dry": "Suszenie",
+          "rinse": "Płukanie",
+          "finish": "Zakończono",
+          "rechecking": "Ponowny odczyt po rozbieżności",
+          "superseded": "Zastąpiono nowszym ustawieniem",
+          "denied": "Samsung odmówił wykonania",
+          "sent": "Wysłano · oczekiwanie na odczyt",
+          "matched": "Stan zgodny",
+          "different": "Stan różni się od oczekiwanego",
+          "authorization": "Wymagane logowanie",
+          "cli_error": "Błąd CLI",
+          "unconfirmed": "Brak potwierdzenia wysyłki",
+          "timeout": "Przekroczono czas oczekiwania",
+          "ok": "Połączono",
+          "internal": "Błąd przetwarzania",
+          "reading": "Pobieranie",
+          "login": "Logowanie",
+          "budget": "Limit dzienny",
+          "queued": "W kolejce",
+          "sending": "Wysyłanie"
+        }
+      },
+      "second_mute": {
+        "name": "Druga komora – Wyciszenie",
+        "state": {
+          "429": "Przerwa po limicie",
+          "on": "Włączone",
+          "off": "Wyłączone",
+          "ready": "Oczekiwanie na odczyt",
+          "stop": "Zatrzymano",
+          "run": "W trakcie",
+          "running": "W trakcie",
+          "active": "Aktywny",
+          "idle": "Bezczynny",
+          "paused": "Wstrzymano",
+          "pause": "Wstrzymano",
+          "detected": "Wykryto dźwięk",
+          "disabled": "Detekcja wyłączona",
+          "eco": "Eco",
+          "unknown": "Brak potwierdzenia stanu",
+          "online": "Online",
+          "muted": "Wyciszony",
+          "unmuted": "Dźwięk włączony",
+          "wash": "Mycie",
+          "dry": "Suszenie",
+          "rinse": "Płukanie",
+          "finish": "Zakończono",
+          "rechecking": "Ponowny odczyt po rozbieżności",
+          "superseded": "Zastąpiono nowszym ustawieniem",
+          "denied": "Samsung odmówił wykonania",
+          "sent": "Wysłano · oczekiwanie na odczyt",
+          "matched": "Stan zgodny",
+          "different": "Stan różni się od oczekiwanego",
+          "authorization": "Wymagane logowanie",
+          "cli_error": "Błąd CLI",
+          "unconfirmed": "Brak potwierdzenia wysyłki",
+          "timeout": "Przekroczono czas oczekiwania",
+          "ok": "Połączono",
+          "internal": "Błąd przetwarzania",
+          "reading": "Pobieranie",
+          "login": "Logowanie",
+          "budget": "Limit dzienny",
+          "queued": "W kolejce",
+          "sending": "Wysyłanie"
+        }
+      },
+      "source": {
+        "name": "Źródło"
+      },
+      "second_source": {
+        "name": "Druga komora – Źródło"
+      },
+      "illuminance": {
+        "name": "Natężenie światła"
+      },
+      "second_illuminance": {
+        "name": "Druga komora – Natężenie światła"
+      },
+      "sound": {
+        "name": "Dźwięk"
+      },
+      "second_sound": {
+        "name": "Druga komora – Dźwięk"
+      },
+      "playback": {
+        "name": "Odtwarzanie",
+        "state": {
+          "429": "Przerwa po limicie",
+          "on": "Włączone",
+          "off": "Wyłączone",
+          "ready": "Oczekiwanie na odczyt",
+          "stop": "Zatrzymano",
+          "run": "W trakcie",
+          "running": "W trakcie",
+          "active": "Aktywny",
+          "idle": "Bezczynny",
+          "paused": "Wstrzymano",
+          "pause": "Wstrzymano",
+          "detected": "Wykryto dźwięk",
+          "disabled": "Detekcja wyłączona",
+          "eco": "Eco",
+          "unknown": "Brak potwierdzenia stanu",
+          "online": "Online",
+          "muted": "Wyciszony",
+          "unmuted": "Dźwięk włączony",
+          "wash": "Mycie",
+          "dry": "Suszenie",
+          "rinse": "Płukanie",
+          "finish": "Zakończono",
+          "rechecking": "Ponowny odczyt po rozbieżności",
+          "superseded": "Zastąpiono nowszym ustawieniem",
+          "denied": "Samsung odmówił wykonania",
+          "sent": "Wysłano · oczekiwanie na odczyt",
+          "matched": "Stan zgodny",
+          "different": "Stan różni się od oczekiwanego",
+          "authorization": "Wymagane logowanie",
+          "cli_error": "Błąd CLI",
+          "unconfirmed": "Brak potwierdzenia wysyłki",
+          "timeout": "Przekroczono czas oczekiwania",
+          "ok": "Połączono",
+          "internal": "Błąd przetwarzania",
+          "reading": "Pobieranie",
+          "login": "Logowanie",
+          "budget": "Limit dzienny",
+          "queued": "W kolejce",
+          "sending": "Wysyłanie"
+        }
+      },
+      "second_playback": {
+        "name": "Druga komora – Odtwarzanie",
+        "state": {
+          "429": "Przerwa po limicie",
+          "on": "Włączone",
+          "off": "Wyłączone",
+          "ready": "Oczekiwanie na odczyt",
+          "stop": "Zatrzymano",
+          "run": "W trakcie",
+          "running": "W trakcie",
+          "active": "Aktywny",
+          "idle": "Bezczynny",
+          "paused": "Wstrzymano",
+          "pause": "Wstrzymano",
+          "detected": "Wykryto dźwięk",
+          "disabled": "Detekcja wyłączona",
+          "eco": "Eco",
+          "unknown": "Brak potwierdzenia stanu",
+          "online": "Online",
+          "muted": "Wyciszony",
+          "unmuted": "Dźwięk włączony",
+          "wash": "Mycie",
+          "dry": "Suszenie",
+          "rinse": "Płukanie",
+          "finish": "Zakończono",
+          "rechecking": "Ponowny odczyt po rozbieżności",
+          "superseded": "Zastąpiono nowszym ustawieniem",
+          "denied": "Samsung odmówił wykonania",
+          "sent": "Wysłano · oczekiwanie na odczyt",
+          "matched": "Stan zgodny",
+          "different": "Stan różni się od oczekiwanego",
+          "authorization": "Wymagane logowanie",
+          "cli_error": "Błąd CLI",
+          "unconfirmed": "Brak potwierdzenia wysyłki",
+          "timeout": "Przekroczono czas oczekiwania",
+          "ok": "Połączono",
+          "internal": "Błąd przetwarzania",
+          "reading": "Pobieranie",
+          "login": "Logowanie",
+          "budget": "Limit dzienny",
+          "queued": "W kolejce",
+          "sending": "Wysyłanie"
+        }
+      },
+      "mode": {
+        "name": "Stan pracy",
+        "state": {
+          "429": "Przerwa po limicie",
+          "on": "Włączone",
+          "off": "Wyłączone",
+          "ready": "Oczekiwanie na odczyt",
+          "stop": "Zatrzymano",
+          "run": "W trakcie",
+          "running": "W trakcie",
+          "active": "Aktywny",
+          "idle": "Bezczynny",
+          "paused": "Wstrzymano",
+          "pause": "Wstrzymano",
+          "detected": "Wykryto dźwięk",
+          "disabled": "Detekcja wyłączona",
+          "eco": "Eco",
+          "unknown": "Brak potwierdzenia stanu",
+          "online": "Online",
+          "muted": "Wyciszony",
+          "unmuted": "Dźwięk włączony",
+          "wash": "Mycie",
+          "dry": "Suszenie",
+          "rinse": "Płukanie",
+          "finish": "Zakończono",
+          "rechecking": "Ponowny odczyt po rozbieżności",
+          "superseded": "Zastąpiono nowszym ustawieniem",
+          "denied": "Samsung odmówił wykonania",
+          "sent": "Wysłano · oczekiwanie na odczyt",
+          "matched": "Stan zgodny",
+          "different": "Stan różni się od oczekiwanego",
+          "authorization": "Wymagane logowanie",
+          "cli_error": "Błąd CLI",
+          "unconfirmed": "Brak potwierdzenia wysyłki",
+          "timeout": "Przekroczono czas oczekiwania",
+          "ok": "Połączono",
+          "internal": "Błąd przetwarzania",
+          "reading": "Pobieranie",
+          "login": "Logowanie",
+          "budget": "Limit dzienny",
+          "queued": "W kolejce",
+          "sending": "Wysyłanie"
+        }
+      },
+      "second_mode": {
+        "name": "Druga komora – Stan pracy",
+        "state": {
+          "429": "Przerwa po limicie",
+          "on": "Włączone",
+          "off": "Wyłączone",
+          "ready": "Oczekiwanie na odczyt",
+          "stop": "Zatrzymano",
+          "run": "W trakcie",
+          "running": "W trakcie",
+          "active": "Aktywny",
+          "idle": "Bezczynny",
+          "paused": "Wstrzymano",
+          "pause": "Wstrzymano",
+          "detected": "Wykryto dźwięk",
+          "disabled": "Detekcja wyłączona",
+          "eco": "Eco",
+          "unknown": "Brak potwierdzenia stanu",
+          "online": "Online",
+          "muted": "Wyciszony",
+          "unmuted": "Dźwięk włączony",
+          "wash": "Mycie",
+          "dry": "Suszenie",
+          "rinse": "Płukanie",
+          "finish": "Zakończono",
+          "rechecking": "Ponowny odczyt po rozbieżności",
+          "superseded": "Zastąpiono nowszym ustawieniem",
+          "denied": "Samsung odmówił wykonania",
+          "sent": "Wysłano · oczekiwanie na odczyt",
+          "matched": "Stan zgodny",
+          "different": "Stan różni się od oczekiwanego",
+          "authorization": "Wymagane logowanie",
+          "cli_error": "Błąd CLI",
+          "unconfirmed": "Brak potwierdzenia wysyłki",
+          "timeout": "Przekroczono czas oczekiwania",
+          "ok": "Połączono",
+          "internal": "Błąd przetwarzania",
+          "reading": "Pobieranie",
+          "login": "Logowanie",
+          "budget": "Limit dzienny",
+          "queued": "W kolejce",
+          "sending": "Wysyłanie"
+        }
+      },
+      "phase": {
+        "name": "Etap programu",
+        "state": {
+          "429": "Przerwa po limicie",
+          "on": "Włączone",
+          "off": "Wyłączone",
+          "ready": "Oczekiwanie na odczyt",
+          "stop": "Zatrzymano",
+          "run": "W trakcie",
+          "running": "W trakcie",
+          "active": "Aktywny",
+          "idle": "Bezczynny",
+          "paused": "Wstrzymano",
+          "pause": "Wstrzymano",
+          "detected": "Wykryto dźwięk",
+          "disabled": "Detekcja wyłączona",
+          "eco": "Eco",
+          "unknown": "Brak potwierdzenia stanu",
+          "online": "Online",
+          "muted": "Wyciszony",
+          "unmuted": "Dźwięk włączony",
+          "wash": "Mycie",
+          "dry": "Suszenie",
+          "rinse": "Płukanie",
+          "finish": "Zakończono",
+          "rechecking": "Ponowny odczyt po rozbieżności",
+          "superseded": "Zastąpiono nowszym ustawieniem",
+          "denied": "Samsung odmówił wykonania",
+          "sent": "Wysłano · oczekiwanie na odczyt",
+          "matched": "Stan zgodny",
+          "different": "Stan różni się od oczekiwanego",
+          "authorization": "Wymagane logowanie",
+          "cli_error": "Błąd CLI",
+          "unconfirmed": "Brak potwierdzenia wysyłki",
+          "timeout": "Przekroczono czas oczekiwania",
+          "ok": "Połączono",
+          "internal": "Błąd przetwarzania",
+          "reading": "Pobieranie",
+          "login": "Logowanie",
+          "budget": "Limit dzienny",
+          "queued": "W kolejce",
+          "sending": "Wysyłanie"
+        }
+      },
+      "second_phase": {
+        "name": "Druga komora – Etap programu",
+        "state": {
+          "429": "Przerwa po limicie",
+          "on": "Włączone",
+          "off": "Wyłączone",
+          "ready": "Oczekiwanie na odczyt",
+          "stop": "Zatrzymano",
+          "run": "W trakcie",
+          "running": "W trakcie",
+          "active": "Aktywny",
+          "idle": "Bezczynny",
+          "paused": "Wstrzymano",
+          "pause": "Wstrzymano",
+          "detected": "Wykryto dźwięk",
+          "disabled": "Detekcja wyłączona",
+          "eco": "Eco",
+          "unknown": "Brak potwierdzenia stanu",
+          "online": "Online",
+          "muted": "Wyciszony",
+          "unmuted": "Dźwięk włączony",
+          "wash": "Mycie",
+          "dry": "Suszenie",
+          "rinse": "Płukanie",
+          "finish": "Zakończono",
+          "rechecking": "Ponowny odczyt po rozbieżności",
+          "superseded": "Zastąpiono nowszym ustawieniem",
+          "denied": "Samsung odmówił wykonania",
+          "sent": "Wysłano · oczekiwanie na odczyt",
+          "matched": "Stan zgodny",
+          "different": "Stan różni się od oczekiwanego",
+          "authorization": "Wymagane logowanie",
+          "cli_error": "Błąd CLI",
+          "unconfirmed": "Brak potwierdzenia wysyłki",
+          "timeout": "Przekroczono czas oczekiwania",
+          "ok": "Połączono",
+          "internal": "Błąd przetwarzania",
+          "reading": "Pobieranie",
+          "login": "Logowanie",
+          "budget": "Limit dzienny",
+          "queued": "W kolejce",
+          "sending": "Wysyłanie"
+        }
+      },
+      "end": {
+        "name": "Planowane zakończenie"
+      },
+      "second_end": {
+        "name": "Druga komora – Planowane zakończenie"
+      },
+      "target": {
+        "name": "Temperatura zadana"
+      },
+      "second_target": {
+        "name": "Druga komora – Temperatura zadana"
+      },
+      "temperature": {
+        "name": "Temperatura"
+      },
+      "second_temperature": {
+        "name": "Druga komora – Temperatura"
+      },
+      "power": {
+        "name": "Zasilanie",
+        "state": {
+          "429": "Przerwa po limicie",
+          "on": "Włączone",
+          "off": "Wyłączone",
+          "ready": "Oczekiwanie na odczyt",
+          "stop": "Zatrzymano",
+          "run": "W trakcie",
+          "running": "W trakcie",
+          "active": "Aktywny",
+          "idle": "Bezczynny",
+          "paused": "Wstrzymano",
+          "pause": "Wstrzymano",
+          "detected": "Wykryto dźwięk",
+          "disabled": "Detekcja wyłączona",
+          "eco": "Eco",
+          "unknown": "Brak potwierdzenia stanu",
+          "online": "Online",
+          "muted": "Wyciszony",
+          "unmuted": "Dźwięk włączony",
+          "wash": "Mycie",
+          "dry": "Suszenie",
+          "rinse": "Płukanie",
+          "finish": "Zakończono",
+          "rechecking": "Ponowny odczyt po rozbieżności",
+          "superseded": "Zastąpiono nowszym ustawieniem",
+          "denied": "Samsung odmówił wykonania",
+          "sent": "Wysłano · oczekiwanie na odczyt",
+          "matched": "Stan zgodny",
+          "different": "Stan różni się od oczekiwanego",
+          "authorization": "Wymagane logowanie",
+          "cli_error": "Błąd CLI",
+          "unconfirmed": "Brak potwierdzenia wysyłki",
+          "timeout": "Przekroczono czas oczekiwania",
+          "ok": "Połączono",
+          "internal": "Błąd przetwarzania",
+          "reading": "Pobieranie",
+          "login": "Logowanie",
+          "budget": "Limit dzienny",
+          "queued": "W kolejce",
+          "sending": "Wysyłanie"
+        }
+      },
+      "second_power": {
+        "name": "Druga komora – Zasilanie",
+        "state": {
+          "429": "Przerwa po limicie",
+          "on": "Włączone",
+          "off": "Wyłączone",
+          "ready": "Oczekiwanie na odczyt",
+          "stop": "Zatrzymano",
+          "run": "W trakcie",
+          "running": "W trakcie",
+          "active": "Aktywny",
+          "idle": "Bezczynny",
+          "paused": "Wstrzymano",
+          "pause": "Wstrzymano",
+          "detected": "Wykryto dźwięk",
+          "disabled": "Detekcja wyłączona",
+          "eco": "Eco",
+          "unknown": "Brak potwierdzenia stanu",
+          "online": "Online",
+          "muted": "Wyciszony",
+          "unmuted": "Dźwięk włączony",
+          "wash": "Mycie",
+          "dry": "Suszenie",
+          "rinse": "Płukanie",
+          "finish": "Zakończono",
+          "rechecking": "Ponowny odczyt po rozbieżności",
+          "superseded": "Zastąpiono nowszym ustawieniem",
+          "denied": "Samsung odmówił wykonania",
+          "sent": "Wysłano · oczekiwanie na odczyt",
+          "matched": "Stan zgodny",
+          "different": "Stan różni się od oczekiwanego",
+          "authorization": "Wymagane logowanie",
+          "cli_error": "Błąd CLI",
+          "unconfirmed": "Brak potwierdzenia wysyłki",
+          "timeout": "Przekroczono czas oczekiwania",
+          "ok": "Połączono",
+          "internal": "Błąd przetwarzania",
+          "reading": "Pobieranie",
+          "login": "Logowanie",
+          "budget": "Limit dzienny",
+          "queued": "W kolejce",
+          "sending": "Wysyłanie"
+        }
+      },
+      "remote": {
+        "name": "Smart Control"
+      },
+      "second_remote": {
+        "name": "Druga komora – Smart Control"
+      },
+      "calls": {
+        "name": "Dzisiejsze wywołania (UTC)"
+      },
+      "quota": {
+        "name": "Przekroczenia limitu"
+      },
+      "status": {
+        "name": "Stan połączenia",
+        "state": {
+          "429": "Przerwa po limicie",
+          "on": "Włączone",
+          "off": "Wyłączone",
+          "ready": "Oczekiwanie na odczyt",
+          "stop": "Zatrzymano",
+          "run": "W trakcie",
+          "running": "W trakcie",
+          "active": "Aktywny",
+          "idle": "Bezczynny",
+          "paused": "Wstrzymano",
+          "pause": "Wstrzymano",
+          "detected": "Wykryto dźwięk",
+          "disabled": "Detekcja wyłączona",
+          "eco": "Eco",
+          "unknown": "Brak potwierdzenia stanu",
+          "online": "Online",
+          "muted": "Wyciszony",
+          "unmuted": "Dźwięk włączony",
+          "wash": "Mycie",
+          "dry": "Suszenie",
+          "rinse": "Płukanie",
+          "finish": "Zakończono",
+          "rechecking": "Ponowny odczyt po rozbieżności",
+          "superseded": "Zastąpiono nowszym ustawieniem",
+          "denied": "Samsung odmówił wykonania",
+          "sent": "Wysłano · oczekiwanie na odczyt",
+          "matched": "Stan zgodny",
+          "different": "Stan różni się od oczekiwanego",
+          "authorization": "Wymagane logowanie",
+          "cli_error": "Błąd CLI",
+          "unconfirmed": "Brak potwierdzenia wysyłki",
+          "timeout": "Przekroczono czas oczekiwania",
+          "ok": "Połączono",
+          "internal": "Błąd przetwarzania",
+          "reading": "Pobieranie",
+          "login": "Logowanie",
+          "budget": "Limit dzienny",
+          "queued": "W kolejce",
+          "sending": "Wysyłanie"
+        }
+      },
+      "last_ok": {
+        "name": "Ostatni udany odczyt"
+      },
+      "last_command": {
+        "name": "Ostatnie polecenie",
+        "state": {
+          "429": "Przerwa po limicie",
+          "on": "Włączone",
+          "off": "Wyłączone",
+          "ready": "Oczekiwanie na odczyt",
+          "stop": "Zatrzymano",
+          "run": "W trakcie",
+          "running": "W trakcie",
+          "active": "Aktywny",
+          "idle": "Bezczynny",
+          "paused": "Wstrzymano",
+          "pause": "Wstrzymano",
+          "detected": "Wykryto dźwięk",
+          "disabled": "Detekcja wyłączona",
+          "eco": "Eco",
+          "unknown": "Brak potwierdzenia stanu",
+          "online": "Online",
+          "muted": "Wyciszony",
+          "unmuted": "Dźwięk włączony",
+          "wash": "Mycie",
+          "dry": "Suszenie",
+          "rinse": "Płukanie",
+          "finish": "Zakończono",
+          "rechecking": "Ponowny odczyt po rozbieżności",
+          "superseded": "Zastąpiono nowszym ustawieniem",
+          "denied": "Samsung odmówił wykonania",
+          "sent": "Wysłano · oczekiwanie na odczyt",
+          "matched": "Stan zgodny",
+          "different": "Stan różni się od oczekiwanego",
+          "authorization": "Wymagane logowanie",
+          "cli_error": "Błąd CLI",
+          "unconfirmed": "Brak potwierdzenia wysyłki",
+          "timeout": "Przekroczono czas oczekiwania",
+          "ok": "Połączono",
+          "internal": "Błąd przetwarzania",
+          "reading": "Pobieranie",
+          "login": "Logowanie",
+          "budget": "Limit dzienny",
+          "queued": "W kolejce",
+          "sending": "Wysyłanie"
+        }
+      },
+      "budget": {
+        "name": "Dzienny limit wywołań"
+      },
+      "progress": {
+        "name": "Postęp"
+      },
+      "second_progress": {
+        "name": "Druga komora – Postęp"
+      },
+      "remaining": {
+        "name": "Pozostały czas"
+      },
+      "second_remaining": {
+        "name": "Druga komora – Pozostały czas"
+      },
+      "program": {
+        "name": "Program"
+      },
+      "second_program": {
+        "name": "Druga komora – Program"
+      },
+      "brightness": {
+        "name": "Poziom jasności"
+      },
+      "second_brightness": {
+        "name": "Druga komora – Poziom jasności"
+      },
+      "microwave": {
+        "name": "Moc mikrofal"
+      },
+      "second_microwave": {
+        "name": "Druga komora – Moc mikrofal"
+      },
+      "watts": {
+        "name": "Pobór mocy"
+      },
+      "second_watts": {
+        "name": "Druga komora – Pobór mocy"
+      },
+      "channel": {
+        "name": "Kanał"
+      },
+      "second_channel": {
+        "name": "Druga komora – Kanał"
+      },
+      "water_temp": {
+        "name": "Temperatura wody"
+      },
+      "second_water_temp": {
+        "name": "Druga komora – Temperatura wody"
+      },
+      "rpm": {
+        "name": "Wirowanie"
+      },
+      "second_rpm": {
+        "name": "Druga komora – Wirowanie"
+      },
+      "rinses": {
+        "name": "Płukania"
+      },
+      "second_rinses": {
+        "name": "Druga komora – Płukania"
+      },
+      "dry_level": {
+        "name": "Poziom suszenia"
+      },
+      "second_dry_level": {
+        "name": "Druga komora – Poziom suszenia"
+      },
+      "humidity": {
+        "name": "Wilgotność"
+      },
+      "second_humidity": {
+        "name": "Druga komora – Wilgotność"
+      }
+    },
+    "binary_sensor": {
+      "door": {
+        "name": "Drzwi"
+      },
+      "second_door": {
+        "name": "Druga komora – Drzwi"
+      },
+      "detected": {
+        "name": "Wykrycie dźwięku"
+      },
+      "second_detected": {
+        "name": "Druga komora – Wykrycie dźwięku"
+      },
+      "listening": {
+        "name": "Detekcja dźwięku"
+      },
+      "second_listening": {
+        "name": "Druga komora – Detekcja dźwięku"
+      },
+      "child_lock": {
+        "name": "Blokada rodzicielska"
+      },
+      "second_child_lock": {
+        "name": "Druga komora – Blokada rodzicielska"
+      },
+      "auto_open": {
+        "name": "Automatyczne otwieranie"
+      },
+      "second_auto_open": {
+        "name": "Druga komora – Automatyczne otwieranie"
+      },
+      "lamp": {
+        "name": "Oświetlenie"
+      },
+      "second_lamp": {
+        "name": "Druga komora – Oświetlenie"
+      }
+    },
+    "select": {
+      "mode": {
+        "name": "Tryb pieczenia",
+        "state": {
+          "convection": "Termoobieg",
+          "conventional": "Góra i dół",
+          "large_grill": "Duży grill",
+          "small_grill": "Mały grill",
+          "keep_warm": "Podtrzymywanie ciepła",
+          "bottom": "Grzanie dolne",
+          "eco_convection": "Termoobieg Eco",
+          "steam_cook": "Gotowanie na parze",
+          "defrost": "Rozmrażanie",
+          "steam_convection": "Termoobieg z parą",
+          "fan_grill": "Grill z wentylatorem",
+          "top_heat_pluse_convection": "Góra i termoobieg",
+          "bottom_heat_pluse_convection": "Dół i termoobieg",
+          "bottom_convection": "Dół i termoobieg",
+          "prove_dough": "Wyrastanie ciasta",
+          "pizza_cook": "Pizza",
+          "drying": "Suszenie",
+          "air_fryer": "Frytkownica powietrzna",
+          "auto": "Automatyczny",
+          "eco": "Eco",
+          "intensive": "Intensywny",
+          "delicate": "Delikatny",
+          "express": "Ekspresowy",
+          "pre_wash": "Płukanie wstępne",
+          "self_clean": "Samoczyszczenie",
+          "extra_silence": "Cichy",
+          "lower": "Dolny kosz",
+          "upper": "Górny kosz",
+          "all": "Całość"
+        }
+      },
+      "second_mode": {
+        "name": "Druga komora – Tryb pieczenia",
+        "state": {
+          "convection": "Termoobieg",
+          "conventional": "Góra i dół",
+          "large_grill": "Duży grill",
+          "small_grill": "Mały grill",
+          "keep_warm": "Podtrzymywanie ciepła",
+          "bottom": "Grzanie dolne",
+          "eco_convection": "Termoobieg Eco",
+          "steam_cook": "Gotowanie na parze",
+          "defrost": "Rozmrażanie",
+          "steam_convection": "Termoobieg z parą",
+          "fan_grill": "Grill z wentylatorem",
+          "top_heat_pluse_convection": "Góra i termoobieg",
+          "bottom_heat_pluse_convection": "Dół i termoobieg",
+          "bottom_convection": "Dół i termoobieg",
+          "prove_dough": "Wyrastanie ciasta",
+          "pizza_cook": "Pizza",
+          "drying": "Suszenie",
+          "air_fryer": "Frytkownica powietrzna",
+          "auto": "Automatyczny",
+          "eco": "Eco",
+          "intensive": "Intensywny",
+          "delicate": "Delikatny",
+          "express": "Ekspresowy",
+          "pre_wash": "Płukanie wstępne",
+          "self_clean": "Samoczyszczenie",
+          "extra_silence": "Cichy",
+          "lower": "Dolny kosz",
+          "upper": "Górny kosz",
+          "all": "Całość"
+        }
+      },
+      "microwave": {
+        "name": "Ustaw moc mikrofal"
+      },
+      "second_microwave": {
+        "name": "Druga komora – Ustaw moc mikrofal"
+      },
+      "course": {
+        "name": "Wybierz program",
+        "state": {
+          "convection": "Termoobieg",
+          "conventional": "Góra i dół",
+          "large_grill": "Duży grill",
+          "small_grill": "Mały grill",
+          "keep_warm": "Podtrzymywanie ciepła",
+          "bottom": "Grzanie dolne",
+          "eco_convection": "Termoobieg Eco",
+          "steam_cook": "Gotowanie na parze",
+          "defrost": "Rozmrażanie",
+          "steam_convection": "Termoobieg z parą",
+          "fan_grill": "Grill z wentylatorem",
+          "top_heat_pluse_convection": "Góra i termoobieg",
+          "bottom_heat_pluse_convection": "Dół i termoobieg",
+          "bottom_convection": "Dół i termoobieg",
+          "prove_dough": "Wyrastanie ciasta",
+          "pizza_cook": "Pizza",
+          "drying": "Suszenie",
+          "air_fryer": "Frytkownica powietrzna",
+          "auto": "Automatyczny",
+          "eco": "Eco",
+          "intensive": "Intensywny",
+          "delicate": "Delikatny",
+          "express": "Ekspresowy",
+          "pre_wash": "Płukanie wstępne",
+          "self_clean": "Samoczyszczenie",
+          "extra_silence": "Cichy",
+          "lower": "Dolny kosz",
+          "upper": "Górny kosz",
+          "all": "Całość"
+        }
+      },
+      "second_course": {
+        "name": "Druga komora – Wybierz program",
+        "state": {
+          "convection": "Termoobieg",
+          "conventional": "Góra i dół",
+          "large_grill": "Duży grill",
+          "small_grill": "Mały grill",
+          "keep_warm": "Podtrzymywanie ciepła",
+          "bottom": "Grzanie dolne",
+          "eco_convection": "Termoobieg Eco",
+          "steam_cook": "Gotowanie na parze",
+          "defrost": "Rozmrażanie",
+          "steam_convection": "Termoobieg z parą",
+          "fan_grill": "Grill z wentylatorem",
+          "top_heat_pluse_convection": "Góra i termoobieg",
+          "bottom_heat_pluse_convection": "Dół i termoobieg",
+          "bottom_convection": "Dół i termoobieg",
+          "prove_dough": "Wyrastanie ciasta",
+          "pizza_cook": "Pizza",
+          "drying": "Suszenie",
+          "air_fryer": "Frytkownica powietrzna",
+          "auto": "Automatyczny",
+          "eco": "Eco",
+          "intensive": "Intensywny",
+          "delicate": "Delikatny",
+          "express": "Ekspresowy",
+          "pre_wash": "Płukanie wstępne",
+          "self_clean": "Samoczyszczenie",
+          "extra_silence": "Cichy",
+          "lower": "Dolny kosz",
+          "upper": "Górny kosz",
+          "all": "Całość"
+        }
+      },
+      "selected_zone": {
+        "name": "Strefa mycia",
+        "state": {
+          "convection": "Termoobieg",
+          "conventional": "Góra i dół",
+          "large_grill": "Duży grill",
+          "small_grill": "Mały grill",
+          "keep_warm": "Podtrzymywanie ciepła",
+          "bottom": "Grzanie dolne",
+          "eco_convection": "Termoobieg Eco",
+          "steam_cook": "Gotowanie na parze",
+          "defrost": "Rozmrażanie",
+          "steam_convection": "Termoobieg z parą",
+          "fan_grill": "Grill z wentylatorem",
+          "top_heat_pluse_convection": "Góra i termoobieg",
+          "bottom_heat_pluse_convection": "Dół i termoobieg",
+          "bottom_convection": "Dół i termoobieg",
+          "prove_dough": "Wyrastanie ciasta",
+          "pizza_cook": "Pizza",
+          "drying": "Suszenie",
+          "air_fryer": "Frytkownica powietrzna",
+          "auto": "Automatyczny",
+          "eco": "Eco",
+          "intensive": "Intensywny",
+          "delicate": "Delikatny",
+          "express": "Ekspresowy",
+          "pre_wash": "Płukanie wstępne",
+          "self_clean": "Samoczyszczenie",
+          "extra_silence": "Cichy",
+          "lower": "Dolny kosz",
+          "upper": "Górny kosz",
+          "all": "Całość"
+        }
+      },
+      "second_selected_zone": {
+        "name": "Druga komora – Strefa mycia",
+        "state": {
+          "convection": "Termoobieg",
+          "conventional": "Góra i dół",
+          "large_grill": "Duży grill",
+          "small_grill": "Mały grill",
+          "keep_warm": "Podtrzymywanie ciepła",
+          "bottom": "Grzanie dolne",
+          "eco_convection": "Termoobieg Eco",
+          "steam_cook": "Gotowanie na parze",
+          "defrost": "Rozmrażanie",
+          "steam_convection": "Termoobieg z parą",
+          "fan_grill": "Grill z wentylatorem",
+          "top_heat_pluse_convection": "Góra i termoobieg",
+          "bottom_heat_pluse_convection": "Dół i termoobieg",
+          "bottom_convection": "Dół i termoobieg",
+          "prove_dough": "Wyrastanie ciasta",
+          "pizza_cook": "Pizza",
+          "drying": "Suszenie",
+          "air_fryer": "Frytkownica powietrzna",
+          "auto": "Automatyczny",
+          "eco": "Eco",
+          "intensive": "Intensywny",
+          "delicate": "Delikatny",
+          "express": "Ekspresowy",
+          "pre_wash": "Płukanie wstępne",
+          "self_clean": "Samoczyszczenie",
+          "extra_silence": "Cichy",
+          "lower": "Dolny kosz",
+          "upper": "Górny kosz",
+          "all": "Całość"
+        }
+      }
+    },
+    "switch": {
+      "power": {
+        "name": "Zasilanie urządzenia"
+      },
+      "sensor_power": {
+        "name": "Zasilanie czujnika"
+      },
+      "mute": {
+        "name": "Wyciszenie"
+      },
+      "auto": {
+        "name": "Automatyczne otwieranie drzwi"
+      },
+      "speed_booster": {
+        "name": "Przyspieszenie"
+      },
+      "sanitize": {
+        "name": "Dezynfekcja"
+      },
+      "listen": {
+        "name": "Analiza dźwięku"
+      }
+    },
+    "button": {
+      "refresh": {
+        "name": "Odśwież"
+      },
+      "refresh_all": {
+        "name": "Odśwież wszystko"
+      },
+      "start": {
+        "name": "Uruchom"
+      },
+      "second_start": {
+        "name": "Druga komora – Uruchom"
+      },
+      "start_heat": {
+        "name": "Uruchom · potwierdź drugim naciśnięciem"
+      },
+      "second_start_heat": {
+        "name": "Druga komora – Uruchom · potwierdź drugim naciśnięciem"
+      },
+      "pause": {
+        "name": "Wstrzymaj"
+      },
+      "second_pause": {
+        "name": "Druga komora – Wstrzymaj"
+      },
+      "stop": {
+        "name": "Zatrzymaj"
+      },
+      "second_stop": {
+        "name": "Druga komora – Zatrzymaj"
+      },
+      "next": {
+        "name": "Następne źródło"
+      }
+    },
+    "light": {
+      "lamp": {
+        "name": "Światło komory"
+      },
+      "second_lamp": {
+        "name": "Druga komora – Światło komory"
+      }
+    },
+    "number": {
+      "target": {
+        "name": "Ustaw temperaturę"
+      },
+      "second_target": {
+        "name": "Druga komora – Ustaw temperaturę"
+      },
+      "time": {
+        "name": "Czas pracy"
+      },
+      "second_time": {
+        "name": "Druga komora – Czas pracy"
+      }
+    },
+    "media_player": {
+      "player": {
+        "name": "Multimedia"
+      }
+    }
+  },
+  "exceptions": {
+    "429": {
+      "message": "Osiągnięto limit Samsunga."
+    },
+    "denied": {
+      "message": "Samsung odmówił wykonania polecenia. Sprawdź Smart Control."
+    },
+    "busy": {
+      "message": "Trwa odczyt lub inne polecenie. Spróbuj za chwilę."
+    },
+    "blocked": {
+      "message": "Sprawdź połączenie z Samsungiem i przerwę po limicie."
+    },
+    "budget": {
+      "message": "Brakuje wywołań na wysyłkę i odczyt kontrolny."
+    },
+    "stale": {
+      "message": "Odśwież dane urządzenia."
+    },
+    "confirm": {
+      "message": "Odśwież stan i ponownie potwierdź uruchomienie."
+    },
+    "invalid": {
+      "message": "Wartość poza zakresem urządzenia."
+    },
+    "unavailable": {
+      "message": "Sprawdź wybór urządzeń w dodatku."
+    },
+    "authorization": {
+      "message": "Samsung odrzucił żądanie. Sprawdź uprawnienia i Smart Control."
+    },
+    "unknown": {
+      "message": "Brak potwierdzenia. Przed kolejną próbą sprawdź stan urządzenia."
+    },
+    "check_oven": {
+      "message": "Przed uruchomieniem odśwież dane piekarnika."
+    },
+    "confirm_heat": {
+      "message": "Nie uruchomiono grzania. Sprawdź komorę, czas i temperaturę. Naciśnij ponownie w ciągu 15 sekund, aby uruchomić."
+    },
+    "refresh_failed": {
+      "message": "Nie udało się przekazać żądania do dodatku"
+    },
+    "refresh_blocked": {
+      "message": "Odczyt niedostępny · {status}"
+    },
+    "enable": {
+      "message": "Włącz Smart Control na urządzeniu i odśwież stan."
+    },
+    "range": {
+      "message": "Najpierw wybierz tryb z zakresem temperatury."
+    },
+    "door": {
+      "message": "Sprawdź tryb, czas, stan pracy i zamknięcie drzwi."
+    }
+  }
+}

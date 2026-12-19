@@ -1,0 +1,6 @@
+## 0.6.0
+
+- Install the integration as a custom HACS repository.
+- Authenticate app discovery and check protocol compatibility.
+- Localize setup, entities and errors in English and Polish.
+- Supply light and dark brand assets at both resolutions.
