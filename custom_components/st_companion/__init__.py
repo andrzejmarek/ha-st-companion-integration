@@ -10,7 +10,7 @@ from .protocol import validated_host, load_key
 
 DOMAIN = "st_companion"
 
-def read_snapshot(config_dir):
+def read_snapshot(config_dir, pairing_key=None):
     try:
         path=Path("/share/st_companion.json")
         if path.is_symlink() or path.stat().st_size>16777216:
@@ -18,7 +18,7 @@ def read_snapshot(config_dir):
         data=json.loads(path.read_text())
         if not isinstance(data, dict):
             raise ValueError
-        validated_host(data, load_key(config_dir))
+        validated_host(data, pairing_key if pairing_key is not None else load_key(config_dir))
         if not isinstance(data["devices"],dict) or not -60<time.time()-data["time"]<180:
             raise ValueError
         for key,item in data["devices"].items():

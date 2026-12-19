@@ -2,7 +2,29 @@
   "config": {
     "abort": {
       "already_configured": "ST Companion jest już skonfigurowany.",
-      "app_offline": "Uruchom dodatek ST Companion i sprawdź klucz parowania oraz wersję protokołu."
+      "app_offline": "Uruchom dodatek ST Companion i sprawdź klucz parowania oraz wersję protokołu.",
+      "reconfigure_successful": "Połączono ponownie."
+    },
+    "step": {
+      "user": {
+        "title": "ST Companion",
+        "description": "W dodatku ST Companion otwórz Ustawienia → Parowanie z Home Assistant → Wygeneruj kod. Wklej go tutaj w ciągu 5 minut.",
+        "data": {
+          "code": "Jednorazowy kod parowania"
+        }
+      },
+      "reconfigure": {
+        "title": "ST Companion",
+        "description": "W dodatku ST Companion otwórz Ustawienia → Parowanie z Home Assistant → Wygeneruj kod. Wklej go tutaj w ciągu 5 minut.",
+        "data": {
+          "code": "Jednorazowy kod parowania"
+        }
+      }
+    },
+    "error": {
+      "app_offline": "Sprawdź, czy dodatek działa, i wygeneruj nowy kod.",
+      "invalid_code": "Kod jest nieprawidłowy, wykorzystany lub wygasł. Wygeneruj nowy.",
+      "save_failed": "Nie udało się zapisać powiązania."
     }
   },
   "entity": {

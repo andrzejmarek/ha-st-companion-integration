@@ -2,7 +2,29 @@
   "config": {
     "abort": {
       "already_configured": "ST Companion is already configured.",
-      "app_offline": "Start the ST Companion app and check the pairing key and protocol version."
+      "app_offline": "Start the ST Companion app and check the pairing key and protocol version.",
+      "reconfigure_successful": "Reconnected successfully."
+    },
+    "step": {
+      "user": {
+        "title": "ST Companion",
+        "description": "Open the ST Companion app and select Settings → Pair with Home Assistant → Generate code. Paste it here within 5 minutes.",
+        "data": {
+          "code": "One-time pairing code"
+        }
+      },
+      "reconfigure": {
+        "title": "ST Companion",
+        "description": "Open the ST Companion app and select Settings → Pair with Home Assistant → Generate code. Paste it here within 5 minutes.",
+        "data": {
+          "code": "One-time pairing code"
+        }
+      }
+    },
+    "error": {
+      "app_offline": "Check that the app is running and generate a new code.",
+      "invalid_code": "Invalid, used or expired code. Generate a new one.",
+      "save_failed": "Unable to save pairing."
     }
   },
   "entity": {

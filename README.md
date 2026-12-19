@@ -6,10 +6,13 @@ This custom integration brings selected SmartThings devices into Home Assistant.
 
 ## Installation
 
-1. Install and [pair the app](https://github.com/andrzejmarek/ha-st-companion-addon#pairing). Sign in, select your devices and check that readings appear in the app.
+1. Install and start the [app](https://github.com/andrzejmarek/ha-st-companion-addon). Sign in, select your devices and check that readings appear in the app.
 2. Open **Settings → Marketplace → Menu → Custom repositories → Add from link**. Paste `https://github.com/andrzejmarek/ha-st-companion-integration` and choose **Integration** if prompted. On systems with HACS, use **HACS → Custom repositories** instead.
 3. Download **ST Companion**, check your configuration and restart Home Assistant.
 4. Open **Settings → Devices & services → Add integration** and search for **ST Companion**. Add one entry per Home Assistant installation.
+5. In the app, open **Settings → Pair with Home Assistant → Generate code**. Paste the one-time code into the setup form within five minutes. A valid existing pairing is reused automatically.
+
+To pair again, open the existing entry’s menu in **Devices & services → ST Companion** and choose **Reconfigure**. Generate a new code in the app. Do not remove the integration first.
 
 ## What appears in Home Assistant
 
@@ -21,6 +24,6 @@ Depending on reported capabilities, devices can expose sensors, binary sensors, 
 
 If setup fails, verify that the app is running and both pairing keys match. Version 0.6.0 uses protocol 1 and rejects stale or unsigned snapshots. Check **Diagnostics** in the app for authorization and rate limits. Keep backups private. Do not include keys, sign-in URLs, snapshots or device IDs in public issues.
 
-Run offline tests with `python3 -m unittest discover -s tests`. The app and integration have their own releases. Update both if the protocol changes.
+Install `cryptography` in your test environment. Run offline tests with `python3 -m unittest discover -s tests`. The app and integration have their own releases. Update both if the protocol changes.
 
 Independent community project. No affiliation with Samsung or the Home Assistant project.
