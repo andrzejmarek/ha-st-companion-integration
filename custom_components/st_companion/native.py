@@ -1,9 +1,7 @@
 """HA-native controls. Send a single authenticated request, never retry a write."""
-import asyncio
 import hashlib
 import hmac
 import json
-import logging
 from .protocol import PROTOCOL, load_key, HOST
 import secrets
 import time
@@ -60,29 +58,6 @@ async def rpc(hass,**fields):
             return payload["result"]
     except (TimeoutError,OSError,ClientError,ValueError,TypeError,KeyError) as err:
         raise problem("unknown") from err
-
-async def watch_snapshots(hass, coordinator):
-    """Wait for signed change notifications. Never call SmartThings from here."""
-    logger = logging.getLogger(__name__)
-    retry = 1
-    while True:
-        try:
-            version = coordinator.data.get("version")
-            if not version:
-                await asyncio.sleep(10)
-                continue
-            current = await rpc(hass, action="watch", version=version)
-            if not isinstance(current, str) or len(current) != 24:
-                raise ValueError("Invalid snapshot version")
-            if current != version and current != coordinator.data.get("version"):
-                await coordinator.async_refresh()
-                if not coordinator.last_update_success or coordinator.data.get("version") == version:
-                    raise ValueError("No newer snapshot")
-            retry = 1
-        except (HomeAssistantError, ValueError, OSError, TimeoutError) as err:
-            logger.debug("Local snapshot notifications unavailable (%s)", type(err).__name__)
-            await asyncio.sleep(retry)
-            retry = min(30, 2 * retry)
 
 def register(entry,add_entities,domain,cls):
     coord=entry.runtime_data

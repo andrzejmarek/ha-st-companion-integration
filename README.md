@@ -22,7 +22,7 @@ Depending on reported capabilities, devices can expose sensors, binary sensors, 
 
 ## Troubleshooting
 
-If setup fails, verify that the app is running and both pairing keys match. Version 0.6.0 uses protocol 1 and rejects stale or unsigned snapshots. Check **Diagnostics** in the app for authorization and rate limits. Keep backups private. Do not include keys, sign-in URLs, snapshots or device IDs in public issues.
+If setup fails, verify that the app is running and both pairing keys match. Version 0.6.x uses protocol 1 and rejects stale or unsigned snapshots. Check **Diagnostics** in the app for authorization and rate limits. Keep backups private. Do not include keys, sign-in URLs, snapshots or device IDs in public issues.
 
 Install `cryptography` in your test environment. Run offline tests with `python3 -m unittest discover -s tests`. The app and integration have their own releases. Update both if the protocol changes.
 

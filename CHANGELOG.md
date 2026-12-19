@@ -1,3 +1,8 @@
+## 0.6.1
+
+- Close the pending local snapshot request before unloading or reconfiguring an entry.
+- Bound shutdown time and retain compatibility with app 0.6.0. No new pairing is required.
+
 ## 0.6.0
 
 - Install the integration as a custom repository via Marketplace or HACS.

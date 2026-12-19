@@ -33,15 +33,22 @@ def read_snapshot(config_dir, pairing_key=None):
     except (OSError,ValueError,TypeError,KeyError) as err:
         raise UpdateFailed("No current, authenticated snapshot from ST Companion") from err
 
+class CompanionCoordinator(DataUpdateCoordinator):
+    """Keep the live listener scoped to this entry."""
+
+    snapshot_watch = None
+
+
 async def async_setup_entry(hass,entry):
     async def refresh():
         data=await hass.async_add_executor_job(read_snapshot, hass.config.config_dir)
         hass.data[DOMAIN]=data["hostname"]
         return data
-    coordinator=DataUpdateCoordinator(hass,logging.getLogger(__name__),name=DOMAIN,
+    coordinator=CompanionCoordinator(hass,logging.getLogger(__name__),name=DOMAIN,
         update_method=refresh,update_interval=timedelta(seconds=10),config_entry=entry)
     await coordinator.async_config_entry_first_refresh()
-    from .native import rpc, watch_snapshots
+    from .native import rpc
+    from .watch import SnapshotWatch
     from homeassistant.exceptions import HomeAssistantError
     try:
         if await rpc(hass,action="ping")=="pong":
@@ -52,11 +59,13 @@ async def async_setup_entry(hass,entry):
     await reconcile(hass, entry, coordinator.data["devices"])
     entry.runtime_data=coordinator
     await hass.config_entries.async_forward_entry_setups(entry,["sensor","binary_sensor","button","switch","light","select","number","media_player"])
-    entry.async_create_background_task(hass, watch_snapshots(hass, coordinator), "Companion live snapshots")
+    watcher = coordinator.snapshot_watch = SnapshotWatch(hass, coordinator, rpc)
+    watcher.task = entry.async_create_background_task(hass, watcher.run(), "Companion live snapshots")
     return True
 
 async def async_unload_entry(hass,entry):
     unloaded=await hass.config_entries.async_unload_platforms(entry,["sensor","binary_sensor","button","switch","light","select","number","media_player"])
     if unloaded:
+        await entry.runtime_data.snapshot_watch.stop()
         hass.data.pop(DOMAIN,None)
     return unloaded
